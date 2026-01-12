@@ -1,0 +1,1234 @@
+CLEAN_DOCUMENT_TEXT = """
+
+## Temel Kavramlar
+### Temel Kavramlar İlk Yardım Nedir?
+Herhangi bir kaza veya yaşamı tehlikeye düşüren bir durumda, sağlık görevlilerinin yardımı sağlanıncaya kadar, hayatın kurtarılması ya da durumun kötüye gitmesini önleyebilmek amacı ile olay yerinde, tıbbi araç gereç aranmaksızın, mevcut araç ve gereçlerle yapılan ilaçsız uygulamalardır.
+
+### Temel Kavramlar Acil Tedavi Nedir?
+Acil tedavi ünitelerinde, hasta/yaralılara doktor ve sağlık personeli tarafından yapılan tıbbi müdahalelerdir.
+
+### İlk Yardım ve Acil Tedavi Arasındaki Fark Nedir?
+Acil tedavi bu konuda ehliyetli kişilerce gerekli donanımla yapılan müdahale olmasına karşın, ilk yardım bu konuda eğitim almış herkesin olayın olduğu yerde bulabildiği malzemeleri kullanarak yaptığı hayat kurtarıcı müdahaledir.
+
+### İlk Yardımcı Kimdir?
+İlk yardım tanımında belirtilen amaç doğrultusunda hasta veya yaralıya tıbbi araç gereç aranmaksızın mevcut araç gereçlerle, ilaçsız uygulamaları yapan eğitim almış kişi ya da kişilerdir.
+
+### İlk Yardımının Öncelikli Amaçları Nelerdir?
+- Hayati tehlikenin ortadan kaldırılması
+- Yaşamsal fonksiyonların sürdürülmesinin sağlanması
+- Hasta/yaralının durumunun kötüleşmesinin önlenmesi
+- İyileşmenin kolaylaştırılması
+
+## İlk Yardımının Temel Uygulamaları Nelerdir?
+İlk yardım temel uygulamaları Koruma, Bildirme, Kurtarma (KBK) olarak ifade edilir.
+
+### Koruma
+Kaza sonuçlarının ağırlaşmasını önlemek için olay yerinin değerlendirilmesini kapsar. En önemli işlem olay yerinde oluşabilecek tehlikeleri belirleyerek güvenli bir çevre oluşturmaktır.
+
+### Bildirme
+Olay / kaza mümkün olduğu kadar hızlı bir şekilde telefon veya diğer kişiler aracılığı ile gerekli yardım kuruluşlarına bildirilmelidir. Türkiye'de ilk yardım gerektiren her durumda telefon iletişimleri, 112 acil telefon numarası üzerinden gerçekleştirilir.
+
+#### 112’nin Aranması Sırasında Nelere Dikkat Edilmelidir?
+- Sakin olunmalı ya da sakin olan bir kişinin araması sağlanmalı
+- 112 merkezi tarafından sorulan sorulara net bir şekilde cevap verilmeli
+- Kesin yer ve adres bilgileri verilirken, olayın olduğu yere yakın bir caddenin ya da çok bilinen bir yerin adı verilmeli
+- Kimin, hangi numaradan aradığı bildirilmeli
+- Hasta/yaralı(lar)ın adı ve olayın tanımı yapılmalı
+- Hasta/yaralı sayısı ve durumu bildirilmeli
+- Eğer herhangi bir ilk yardım uygulaması yapıldıysa nasıl bir yardım verildiği belirtilmeli
+- 112 hattında bilgi alan kişi, gerekli olan tüm bilgileri aldığını söyleyinceye kadar telefon kapatılmamalıdır.
+
+### Kurtarma (Müdahale)
+Olay yerinde hasta / yaralılara müdahale hızlı ancak sakin bir şekilde yapılmalıdır.
+
+## İlk Yardımcının Görev ve Sorumlulukları
+### İlk Yardımcının Müdahale İle İlgili Öncelikli Yapması Gerekenler
+- Hasta / yaralıların durumu değerlendirilir (ABC) ve öncelikli müdahale edilecekler belirlenir
+- Hasta/yaralının korku ve endişeleri giderilir
+- Hasta/yaralıya müdahalede yardımcı olacak kişiler organize edilir
+- Hasta/yaralının durumunun ağırlaşmasını önlemek için kendi kişisel olanakları ile gerekli müdahalelerde bulunulur
+- Kırıklara yerinde müdahale edilir
+- Hasta/yaralı sıcak tutulur
+- Hasta/yaralının yarasını görmesine izin verilmez
+- Hasta/yaralıyı hareket ettirmeden müdahale yapılır
+- Hasta/yaralının en uygun yöntemlerle en yakın sağlık kuruluşuna sevki sağlanır (112) (Ağır hasta/yaralı bir kişi hayati tehlikede olmadığı sürece asla yerinden kıpırdatılmamalıdır).
+
+### İlk Yardımcının Özellikleri Nasıl Olmalıdır?
+Olay yeri genellikle insanların telaşlı ve heyecanlı oldukları ortamlardır. Bu durumda ilk yardımcı sakin ve kararlı bir şekilde olayın sorumluluğunu alarak gerekli müdahaleleri doğru olarak yapmalıdır.
+- Önce kendi can güvenliğini korumalı
+- Sakin, kendine güvenli ve pratik olmalı
+- Eldeki olanakları değerlendirebilmeli
+- Olayı anında ve doğru olarak haber vermeli (112’yi aramak)
+- Çevredeki kişileri organize edebilmeli ve onlardan yararlanabilmeli
+- İyi bir iletişim becerisine sahip olmalıdır.
+
+## Hayat Kurtarma Zinciri Nedir?
+Hayat kurtarma zinciri 4 halkadan oluşur. Son iki halka ileri yaşam desteğine aittir ve ilk yardımcının görevi değildir.
+1) Sağlık kuruluşuna haber verilmesi
+2) Olay yerinde Temel Yaşam Desteği yapılması
+3) Ambulans ekiplerince müdahaleler yapılması
+4) Hastane acil servislerinde müdahale yapılmasıdır.
+
+## İlk Yardımının ABC’si Nedir?
+Bilinç kontrol edilmeli, bilinç kapalı ise aşağıdakiler hızla değerlendirilmelidir:
+- A: Hava yolu açıklığının değerlendirilmesi
+- B: Solunumun değerlendirilmesi (Bak-Dinle-Hisset)
+- C: Dolaşımın değerlendirilmesi (Şah damarından 5 saniye nabız alınarak yapılır)
+
+## 2-Hasta/Yaralının ve Olay Yerinin Değerlendirilmesi
+
+### İlk Yardımcının Bilmesi Gereken ve Vücudu Oluşturan Sistemler Nelerdir?
+İlk yardımcının insan vücudu, yapısı ve işleyişi konusunda bazı temel kavramları bilmesi, ilk yardımcı olarak yapacağı müdahalelerde bilinçli olmasını kolaylaştırır.
+
+- **Hareket sistemi:** Vücudun hareket etmesini, desteklenmesini sağlar ve koruyucu görev yapar. Hareket sistemi şu yapılardan oluşur:
+    - Kemikler
+    - Eklemler
+    - Kaslar
+- **Dolaşım sistemi:** Vücut dokularının oksijen, besin, hormon, bağışıklık elemanı ve benzeri elemanları taşır ve yeniden geriye toplar. Dolaşım sistemi şu yapılardan oluşur:
+    - Kalp
+    - Kan damarları
+    - Kan
+- **Sinir sistemi:** Bilinç, anlama, düşünme, algılama, hareketlerinin uyumu, dengesi ve solunum ile dolaşımı sağlar. Sinir sistemi şu yapılardan oluşur:
+    - Beyin
+    - Beyincik
+    - Omurilik
+    - Omurilik soğanı
+- **Solunum sistemi:** Vücuda gerekli olan gaz alışverişi görevini yaparak hücre ve dokuların oksijenlenmesini sağlar. Solunum sistemi şu organlardan oluşur:
+    - Solunum yolları
+    - Akciğerler
+- **Boşaltım sistemi:** Kanı süzerek gerekli maddelerin vücutta tutulması, zararlı olanların atılması görevlerini yaparak vücutta iç dengeyi korur. Boşaltım sistemi şu organlardan oluşur:
+    - İdrar borusu
+    - İdrar kesesi
+    - İdrar kanalları
+    - Böbrekler
+- **Sindirim sistemi:** Ağızdan alınan besinlerin öğütülerek sindirilmesi ve kan dolaşımı vasıtasıyla vücuda dağıtılmasını sağlar. Sindirim sistemi şu organlardan oluşur:
+    - Dil ve dişler
+    - Yemek borusu
+    - Mide
+    - Safra kesesi
+    - Pankreas
+    - Bağırsaklar
+
+### Yaşam Bulguları İle İlgili Önemli Göstergeler Nelerdir?
+Hasta/yaralıyı değerlendirmeden önce yaşam bulgularının anlamlarının bilinmesi gerekmektedir. Çünkü bu bulguların var veya yok olması yapılacak müdahaleler için önem taşımaktadır. Yaşam bulguları dediğimizde, hasta/yaralının;
+- Bilinci,
+- Solunumu,
+- Dolaşımı,
+- Vücut Isısı,
+- Kan basıncından söz edilmektedir.
+
+### Bilinç Durumunun Değerlendirilmesi
+Öncelikle, hasta/yaralının bilinç durumu değerlendirilir. Normal bir kişi kendine yöneltilen tüm uyarılara cevap verir. Bilinç düzeyi yaralanmanın ağırlığını gösterir.
+- **1. Derece Bilinç Kaybı:** Sözlü ve gürültülü uyaranlara cevap verir.
+- **2. Derece Bilinç Kaybı:** Ağrılı uyaranlara cevap verir.
+- **3. Derece Bilinç Kaybı:** Tüm uyaranlara karşı tepkisizdir, cevap vermez.
+
+### Solunum Değerlendirilmesi
+Hasta/yaralının solunumu değerlendirilirken; solunum sıklığına, solunum aralıklarının eşitliğine ve solunum derinliğine bakılır. Kişinin 1 dakika içinde nefes alma ve verme sayısı solunum sıklığıdır.
+- Sağlıklı yetişkin bir kişide dakikada solunum sayısı 12 – 20,
+- Çocuklarda 16 – 22,
+- Bebeklerde 18 - 24’dür.
+
+### Kan Basıncının Değerlendirilmesi
+Hasta/yaralı değerlendirilirken kan basıncı kontrol edilmez. Ancak, kan basıncının anlamının bilinmesi önemlidir. Kalbin kasılma ve gevşeme anında damar duvarına yaptığı basınçtır. Kalbin kanı pompalama gücünü gösterir. Normal değeri 100/50 - 140/100 mm Hg’dir.
+
+### Nabız Değerlendirilmesi
+Kalp atımlarının atardamar duvarına yaptığı basıncın damar duvarında parmak uçlarıyla hissedilmesine nabız denmektedir.
+- Yetişkin bir kişide normal nabız sayısı dakikada 60 – 100
+- Çocuklarda 100 – 120
+- Bebeklerde 100 - 140’dır.
+
+### Vücutta Nabız Alınabilen Bölgeler Nelerdir?
+- Şah damarı (adem elmasının her iki yanında)
+- Ön-kol damarı (Bileğin iç yüzü, başparmağın üst hizası)
+- Bacak damarı (Ayak sırtının merkezinde)
+- Kol damarı (Kolun iç yüzü, dirseğin üstü)
+- Hasta/yaralıların dolaşımını değerlendirirken, çocuk ve yetişkinlerde şah damarından, bebeklerde kol atardamarından nabız alınır.
+
+### Vücut Isısının Değerlendirilmesi
+İlk yardımda vücut ısısı koltuk altından ölçülmelidir. Normal vücut ısısı 36,5 C’dir. Normal değerin üstünde olması yüksek ateş, altında olması düşük ateş olarak belirtilir. 41 – 42 C üstü ve 34,5 C tehlike olduğunu ifade eder. 31.0 C ve altı ölümcüldür.
+
+### Hasta/Yaralının Değerlendirilmesinin Amacı Nedir?
+- Hastalık ya da yaralanmanın ciddiyetinin değerlendirmesi,
+- İlk yardım önceliklerinin belirlenmesi,
+- Yapılacak ilk yardım yönteminin belirlenmesi,
+- Güvenli bir müdahale sağlanması.
+
+### Hasta/Yaralının İlk Değerlendirilme Aşamaları Nelerdir?
+Hasta/yaralıya sözlü uyaranla ya da hafifçe omzuna dokunarak “iyi misiniz?” diye sorularak bilinç durumu değerlendirmesi yapılır. Bilinç durumunun değerlendirilmesi daha sonraki aşamalar için önemlidir. Buna göre hasta/yaralının ilk değerlendirilme aşamaları şunlardır:
+
+### A. Havayolu Açıklığının Değerlendirilmesi
+- Özellikle bilinç kaybı olanlarda dil geri kaçarak solunum yolunu tıkayabilir ya da kusmuk, yabancı cisimlerle solunum yolu tıkanabilir. Havanın akciğerlere ulaşabilmesi için hava yolunun açık olması gerekir.
+- Hava yolu açıklığı sağlanırken hasta/yaralı baş, boyun, gövde ekseni düz olacak şekilde yatırılmalıdır.
+- Bilinç kaybı belirlenmiş kişide; ağız içine önce göz ile bakılmalı, eğer yabancı cisim var ise işaret parmağı yandan ağız içine sokularak cisim çıkartılmalıdır.
+- Daha sonra bir el hasta/yaralının alnına, diğer elin 2 parmağı çene kemiğinin üzerine koyulur, alından bastırılıp çeneden kaldırılarak baş geriye doğru itilip Baş geri - Çene yukarı pozisyonu verilir. Bu işlemler sırasında sert hareketlerden kaçınılmalıdır.
+
+### B. Solunumun Değerlendirilmesi
+İlk yardımcı, başını hasta/yaralının göğsüne bakacak şekilde yan çevirerek yüzünü hasta/yaralının ağzına yaklaştırır, bak – dinle - hisset yöntemi ile solunum yapıp yapmadığını 10 saniye süre ile değerlendirir.
+- Göğüs kafesinin solunum hareketine bakılır,
+- Eğilip kulağını hastanın ağzına yaklaştırarak solunum dinlenir ve hastanın soluğunu yanağında hissetmeye çalışılır,
+- Solunum yoksa derhal yapay solunuma başlanır.
+
+### C. Dolaşımın Değerlendirilmesi
+Dolaşımın değerlendirilmesi için ilk yardımcı; çocuk ve yetişkinlerde şah damarından, bebeklerde kol atardamarından 3 parmakla 5 saniye süre ile nabız almaya çalışılır. İlk değerlendirme sonucu hasta/yaralının bilinci kapalı fakat solunum ve nabzı varsa derhal koma pozisyonuna getirerek diğer yaralılar değerlendirilir.
+
+### Hasta/Yaralının İkinci Değerlendirmesi Nasıl Olmalıdır?
+İlk muayene ile hasta/yaralının yaşam belirtilerinin varlığı güvence altına alındıktan sonra ilk yardımcı ikinci muayene aşamasına geçerek baştan aşağı muayene yapar. İkinci değerlendirme aşamaları şunlardır:
+
+### Görüşerek Bilgi Edinme
+- Kendini tanıtır,
+- Hasta/yaralının ismini öğrenir ve adıyla hitap eder,
+- Hoşgörülü ve nazik davranarak güven sağlar,
+- Hasta/yaralının endişelerini gidererek rahatlatır,
+- Olayın mahiyeti, koşulları, kişisel özgeçmişleri, sonuç olarak ne yedikleri, kullanılan ilaçlar ve alerjinin varlığı sorularak öğrenilir.
+
+### Baştan Aşağı Kontrol Yapılır
+- Bilinç düzeyi, anlama, algılama,
+- Solunum sayısı, ritmi, derinliği,
+- Nabız sayısı, ritmi, şiddeti,
+- Vücut veya cilt ısısı, nemi, rengi
+
+**Bölgelere Göre Kontrol:**
+- **Baş:** Saç, saçlı deri, baş ve yüzde yaralanma, morluk olup olmadığı, kulak ya da burundan sıvı veya kan gelip gelmediği değerlendirilir, ağız içi kontrol edilir.
+- **Boyun:** Ağrı, hassasiyet, şişlik, şekil bozukluğu araştırılır. Aksi ispat edilinceye kadar boyun zedelenmesi ihtimali göz ardı edilmemelidir.
+- **Göğüs kafesi:** Saplanmış cisim, açık yara, şekil bozukluğu ya da morarma olup olmadığı, hafif baskı ile ağrı oluşup oluşmadığı, kanama olup olmadığı değerlendirilmelidir. Göğüs kafesi genişlemesinin normal olup olmadığı araştırılmalıdır. Göğüs muayenesinde eller arkaya kaydırılarak hasta/yaralının sırtı da kontrol edilmelidir.
+- **Karın boşluğu:** Saplanmış cisim, açık yara, şekil bozukluğu, şişlik, morarma, ağrı ya da duyarlılık olup olmadığı ve karnın yumuşaklığı değerlendirilmelidir. Eller bel tarafına kaydırılarak muayene edilmeli, ardından kalça kemiklerinde de aynı araştırma yapılarak kırık veya yara olup olmadığı araştırılmalıdır.
+- **Kol ve bacaklar:** Kuvvet, his kaybı varlığı, ağrı, şişlik, şekil bozukluğu, işlev kaybı ve kırık olup olmadığı, nabız noktalarından nabız alınıp alınmadığı değerlendirilmelidir.
+
+İkinci değerlendirmeden sonra mevcut duruma göre yapılacak müdahale yöntemi seçilir.
+
+### Olay Yerini Değerlendirmenin Amacı Nedir?
+- Olay yerinde tekrar kaza olma riskinin ortadan kaldırılması,
+- Olay yerindeki hasta/yaralı sayısının ve türlerinin belirlenmesi,
+- Olay yerinin hızlı bir şekilde değerlendirilmesinin ardından yapılacak müdahaleler planlanır.
+
+### Olay Yerinin Değerlendirilmesinde Yapılacak İşler Nelerdir?
+Herhangi bir olay yerinin değerlendirilmesinde aşağıdakiler mutlaka yapılmalıdır:
+- Kazaya uğrayan araç mümkünse yolun dışına ve güvenli bir alana alınmalı, kontağı kapatılmalı, el freni çekilmeli, araç LPG’li ise aracın bagajında bulunan tüpün vanası kapatılmalıdır.
+- Olay yeri yeterince görünebilir biçimde işaretlenmelidir. Kaza noktasının önüne ve arkasına gelebilecek araç sürücülerini yavaşlatmak ve olası bir kaza tehlikesini önlemek için uyarı işaretleri yerleştirilmeli, bunun için üçgen reflektörler kullanılmalıdır.
+- Olay yerinde hasta/yaralıya yapılacak yardımı güçleştirebilecek veya engelleyebilecek meraklı kişiler olay yerinden uzaklaştırılmalıdır.
+- Olası patlama ve yangın riskini önlemek için olay yerinde sigara içilmemelidir.
+- Gaz varlığı söz konusu ise oluşabilecek zehirlenmelerin önlenmesi için gerekli önlemler alınmalıdır.
+- Ortam havalandırılmalıdır.
+- Kıvılcım oluşturabilecek ışıklandırma veya çağrı araçlarının kullanılmasına izin verilmemelidir.
+- Hasta/yaralı yerinden oynatılmamalıdır.
+- Hasta/yaralı hızla yaşam bulguları yönünden (ABC) değerlendirilmelidir.
+- Hasta/yaralı kırık ve kanama yönünden değerlendirilmelidir.
+- Hasta/yaralı sıcak tutulmalıdır.
+- Hasta/yaralının bilinci kapalı ise ağızdan hiçbir şey verilmemelidir.
+- Tıbbi yardım istenmelidir (112).
+- Hasta/yaralının endişeleri giderilmeli, nazik ve hoşgörülü olunmalıdır.
+- Hasta/yaralının paniğe kapılmasını engellemek için yarasını görmesine izin verilmemelidir.
+- Hasta/yaralı ve olay hakkındaki bilgiler kaydedilmelidir.
+- Yardım ekibi gelene kadar olay yerinde kalınmalıdır.
+## 3-Temel Yaşam Desteği
+
+### Solunum ve Kalp Durması Nedir?
+- **Solunum durması:** Solunum hareketlerinin durması nedeniyle vücudun yaşamak için ihtiyacı olan oksijenden yoksun kalmasıdır. Hemen yapay solunuma başlanmaz ise bir süre sonra kalp durması meydana gelir.
+- **Kalp durması:** Bilinci kapalı kişide kalp atımının olmaması durumudur. Kalp durmasına en kısa sürede müdahale edilmezse dokuların oksijenlenmesi bozulacağı için beyin hasarı oluşur.
+
+Kişide solunumun olmaması, bilincin kapalı olması, hiç hareket etmemesi ve uyaranlara cevap vermemesi kalp durmasının belirtisidir.
+
+**Temel Yaşam Desteği Tanımı:** Yaşam kurtarmak amacı ile hava yolu açıklığı sağlandıktan sonra, solunumu ve/veya kalbi durmuş kişiye yapay solunum ile akciğerlerine oksijen gitmesini, dış kalp masajı ile de kalpten kan pompalanmasını sağlamak üzere yapılan ilaçsız müdahalelerdir.
+
+### Hava Yolunu Açmak İçin Baş Geri Çene Yukarı Pozisyonu Nasıl Verilir?
+Bilinci kapalı bütün hasta/yaralılarda solunum yolu kontrol edilmelidir. Çünkü dil geriye kayabilir ya da herhangi bir yabancı madde solunum yolunu tıkayabilir. Önce ağız içine gözle bakılır, eğer yabancı cisim var ise çıkarıldıktan sonra hastaya baş geri çene yukarı pozisyonu verilir.
+Bunun için;
+- Bir el alına yerleştirilir,
+- Diğer elin iki parmağı çene kemiğinin üzerine yerleştirilir,
+- Alından bastırılıp, çeneden kaldırılarak baş geriye doğru itilir,
+- Böylece dil yerinden oynatılarak hava yolu açıklığı sağlanmış olur.
+
+### Yapay Solunum Nasıl Yapılır?
+- Hasta/yaralının hava yolu açıldıktan sonra, solunum bak – dinle - hisset yöntemi ile değerlendirilir,
+- Normal solunum yoksa (solunum yoksa veya yetersiz ve düzensiz ise) hemen yapay solunuma başlanır.
+
+
+
+## Yetişkinlerde Dış Kalp Masajı ve Yapay Solunumun Birlikte Uygulanması
+1) Kendisinin ve hasta/yaralının güvenliğinden emin olunur,
+2) Hasta/yaralının omuzlarına dokunup “iyi misiniz?” diye sorularak bilinci kontrol edilir, eğer bilinci yok ise:
+3) Çevreden yüksek sesle yardım çağrılır; 112 aratılır;
+4) Hasta/yaralı sert bir zemin üzerine sırt üstü yatırılır,
+5) Hasta/yaralının yanına diz çökülür,
+6) Hasta/yaralının boynunu ve göğsünü saran giysiler açılır,
+7) Hasta/yaralının ağız içi kontrol edilir; görünen yabancı cisim var ise çıkartılır,
+8) Hava yolunu açmak için bir el hasta/yaralının alnına, diğer elin iki parmağı çene kemiğinin üzerine yerleştirilir,
+9) Çene kemiğinin uzun kenarı yere dik gelecek şekilde alından bastırılıp, çeneden kaldırılarak baş geriye doğru itilir; hastaya baş geri çene yukarı pozisyonu verilir,
+10) Hasta/yaralının solunum yapıp yapmadığı bak – dinle - hisset yöntemiyle 10 saniye süre ile kontrol edilir:
+    - Göğüs kafesinin solunum hareketlerine bakılır,
+    - Eğilip, kulağını hastanın ağzına yaklaştırarak solunum dinlenirken diğer el göğüs üzerine hafifçe yerleştirilerek hissedilir.
+11) Hasta/ yaralının solunumu yok ise,
+12) Çevrede başka kimse yok ve ilk yardımcı yalnız ise, kendisi 112’yi arar,
+13) Kalp basısı uygulamak için göğüs kemiğinin alt ve üst ucu tespit edilerek alt yarısına bir elin topuğu yerleştirilir,
+14) Diğer el bu elin üzerine yerleştirilir,
+15) Her iki elin parmakları birbirine kenetlenir,
+16) Ellerin parmakları göğüs kafesiyle temas ettirilmeden, dirsekler bükülmeden, göğüs kemiği üzerine vücuda dik olacak şekilde tutulur,
+17) Göğüs kemiği 5 cm aşağı inecek şekilde (yandan bakıldığında göğüs yüksekliğinin 1/3’ü kadar) 30 kalp basısı uygulanır, bu işlemin hızı dakikada 100 bası olacak şekilde ayarlanır,
+18) Baş geri çene yukarı pozisyonu tekrar verilerek hava yolu açıklığı sağlanır,
+19) Alnın üzerine konulan elin baş ve işaret parmağını kullanarak hasta/ yaralının burnu kapatılır,
+20) Normal bir soluk alınır, baş geri çene yukarı pozisyonunda iken hasta/yaralının ağzını içine alacak şekilde ağız yerleştirilir,
+21) Hasta /yaralının göğsünü yükseltmeye yarayacak kadar her biri 1 saniye süren 2 nefes verilir, havanın geriye çıkması için zaman verilir,
+22) Hasta/ yaralıya 30 kalp masajından sonra 2 solunum yaptırılır, (30;2)
+23) Temel yaşam desteğine hasta/yaralının yaşamsal refleksleri veya tıbbi yardım gelene kadar kesintisiz devam edilir.
+
+## Çocuklarda (1 - 8 Yaş) Dış Kalp Masajı ve Yapay Solunumun Birlikte Uygulanması
+1) Kendisinin ve çocuğun güvenliğinden emin olunur,
+2) Çocuğun omuzlarına dokunup “iyi misiniz?” diye sorularak bilinci kontrol edilir; eğer bilinci yok ise:
+3) Çevreden yüksek sesle yardım çağrılır; 112 aratılır;
+4) Çocuk sert bir zemin üzerine sırt üstü yatırılır,
+5) Çocuğun yanına diz çökülür,
+6) Çocuğun boynunu ve göğsünü saran giysiler açılır,
+7) Ağız içi gözle kontrol edilir; hava yolu tıkanıklığına neden olan yabancı cisim var ise çıkartılır,
+8) Hava yolunu açmak için bir el hasta/yaralının alnına, diğer elin iki parmağı çene kemiğinin üzerine yerleştirilir,
+9) Çene kemiğinin uzun kenarı yere dik gelecek şekilde alından bastırılıp, çeneden kaldırılarak baş geriye doğru itilir; çocuğa baş geri çene yukarı pozisyonu verilir,
+10) Hasta/yaralının solunum yapıp yapmadığı bak-dinle-hisset yöntemiyle 10 saniye süre ile kontrol edilir:
+    - Göğüs kafesinin solunum hareketlerine bakılır,
+    - Eğilip, kulağını hastanın ağzına yaklaştırarak solunum dinlenirken diğer el göğüs üzerine hafifçe yerleştirilerek hissedilir.
+11) Solunum yok ise; alnın üzerine konulan elin baş ve işaret parmağını kullanarak çocuğun burnu kapatılır,
+12) Baş geri çene yukarı pozisyonunda iken çocuğun ağzını içine alacak şekilde ağız yerleştirilir,
+13) Çocuğun göğsünü yükseltmeye yarayacak kadar her biri 1 saniye süren 2 nefes verilir, havanın geriye çıkması için zaman verilir,
+14) Kalp basısı uygulamak için göğüs kemiğinin alt ve üst ucu tespit edilerek alt yarısına bir elin topuğu yerleştirilir, (çocuk yetişkin görünümündeyse yetişkinlerde olduğu gibi iki el ile kalp basısı uygulanır),
+15) Elin parmakları göğüs kafesiyle temas ettirilmeden, dirsek bükülmeden, göğüs kemiği üzerine vücuda dik olacak şekilde tutulur,
+16) Göğüs kemiği 5 cm aşağı inecek şekilde (yandan bakıldığında göğüs yüksekliğinin 1/3’ü kadar) 30 kalp basısı uygulanır, bu işlemin hızı dakikada 100 bası olacak şekilde ayarlanır,
+17) Çocuğa 30 kalp masajından sonra 2 solunum yaptırılır (30;2),
+18) İlkyardımcı yalnız ise; 30;2 göğüs basısının 5 tur tekrarından sonra 112’yi kendisi arar,
+19) Temel yaşam desteğine çocuğun yaşamsal refleksleri veya tıbbi yardım gelene kadar kesintisiz devam edilir.
+
+## Bebeklerde (0–12 Ay) Dış Kalp Masajı ve Yapay Solunumun Birlikte Uygulanması
+1) Kendisinin ve bebeğin güvenliğinden emin olunur,
+2) Ayak tabanına hafifçe vurarak bilinci kontrol edilir; eğer bilinci yok ise,
+3) Çevreden yüksek sesle yardım çağrılır; 112 aratılır;
+4) Bebek sert bir zemin üzerine sırt üstü yatırılır,
+5) İlk yardımcı temel yaşam desteği uygulayacağı pozisyonu alır (yerde uygulama yapacak ise diz çöker, masa v.b. yerde uygulama yapacak ise ayakta durur),
+6) Bebeğin boynunu ve göğsünü saran giysiler açılır,
+7) Ağız içi gözle kontrol edilir; hava yolu tıkanıklığına neden olan yabancı cisim var ise çıkartılır,
+8) Hava yolunu açmak için, bir el bebeğin alnına, diğer elin iki parmağı çene kemiğine koyulup baş hafifçe yukarı geri itilerek eğilir, baş geri çene yukarı pozisyonu verilir,
+9) Bebeğin solunum yapıp yapmadığı bak-dinle-hisset yöntemiyle 10 saniye süre ile kontrol edilir:
+    - Göğüs kafesinin solunum hareketlerine bakılır,
+    - Eğilip, kulağını hastanın ağzına yaklaştırarak solunum dinlenirken diğer el göğüs üzerine hafifçe yerleştirilerek hissedilir,
+10) Solunum yoksa ağız dolusu nefes alınır ve ağız bebeğin ağız ve burnunu içine alacak şekilde yerleştirilir,
+11) Bebeğin göğsünü yükseltmeye yarayacak kadar her biri 1 saniye süren 2 solunum verilir, havanın geriye çıkması için zaman verilir,
+12) Kalp basısı uygulamak için bebeğin (iki meme başının altındaki hattın ortası göğüs merkezini oluşturur) göğüs merkezi belirlenir,
+13) Bir elin orta ve yüzük parmağı bebeğin göğüs merkezine yerleştirilir,
+14) Göğüs kemiği 4 cm aşağı inecek şekilde (yandan bakıldığında göğüs yüksekliğinin 1/3’ü kadar) 30 kalp basısı uygulanır, bu işlemin hızı dakikada 100 bası olacak şekilde ayarlanır,
+15) Bebeğe 30 kalp masajından sonra 2 solunum yaptırılır (30;2),
+16) İlk yardımcı yalnız ise; 30;2 göğüs basısının 5 tur tekrarından sonra 112’yi kendisi arar,
+17) Temel yaşam desteğine bebeğin yaşamsal refleksleri veya tıbbi yardım gelene kadar kesintisiz devam edilir.
+
+
+
+## Hava Yolu Tıkanıklığı Nedir?
+Hava yolunun, solunumu gerçekleştirmek için gerekli havanın geçişine engel olacak şekilde tıkanmasıdır. Tıkanma tam tıkanma ya da kısmi tıkanma şeklinde olabilir.
+
+### Hava Yolu Tıkanıklığı Belirtileri Nelerdir?
+- **Kısmi tıkanma belirtileri:** Öksürür, nefes alabilir, konuşabilir. Bu durumda hastaya dokunulmaz, öksürmeye teşvik edilir.
+- **Tam tıkanma belirtileri:** Nefes alamaz, acı çeker, ellerini boynuna götürür, konuşamaz, rengi morarmıştır. Bu durumda Heimlich Manevrası (=Karına bası uygulama) yapılır.
+
+### Bilinci Yerinde Tam Tıkanıklık Olan Kişilerde Heimlich Manevrası Nasıl Uygulanır?
+- Hastanın yanında veya arkasında durulur,
+- Bir elle göğsü desteklenerek öne eğilmesi sağlanır,
+- Diğer elin topuğu ile hızla 5 kez sırtına (kürek kemikleri arasına) süpürür tarzda vurulur,
+- Tıkanıklığın açılıp açılmadığına bakılır, açıldıysa işlem durdurulur,
+- Tıkanıklık açılmadıysa heimlich manevrası yapılır;
+- Hastanın arkasına geçip sarılarak gövdesi kavranır,
+- Bir elin başparmağı midenin üst kısmına, göğüs kemiği altına gelecek şekilde yumruk yaparak konur. Diğer el ile yumruk yapılan el kavranır,
+- Kuvvetle arkaya ve yukarı doğru bastırılır,
+- Bu hareket 5 kez yabancı cisim çıkıncaya kadar tekrarlanır,
+- Tıkanıklık açılmadıysa tekrar sırtına vurulur,
+- Bu işlemler 5’er kez olacak şekilde dönüşümlü olarak tekrarlanır,
+- Hastanın bilinci kapanırsa, sert zemin üzerine yatırılır,
+- Şah damarından nabız ve solunum değerlendirilir,
+- Tıbbi yardım istenir (112),
+- Temel yaşam desteği uygulanır.
+
+### Bilincini Kaybetmiş (Bilinci Kapalı) Kişilerde Heimlich Manevrası
+- Hasta yere yatırılır, yan pozisyonda sırtına 5 kez vurulur,
+- Tıkanma açılmadığı takdirde hasta düz bir zeminde başı yana çevrilir,
+- Hastanın bacakları üzerine ata biner şekilde oturulur,
+- Bir elin topuğunu göbek ile göğüs kemiği arasına yerleştirilir, diğer el üzerine konur,
+- Göbeğin üzerinden kürek kemiklerine doğru eğik bir baskı uygulanır,
+- Şah damarından nabız ve solunum değerlendirilir,
+- İşleme yabancı cisim çıkıncaya kadar devam edilir,
+- Tıbbi yardım istenir (112),
+- Bu hareketi 5–7 kez yabancı cisim çıkıncaya kadar ya da yardım gelinceye kadar devam edin,
+- Bu tür olgularda havayolu tıkanıklığından şüphelenildiğinde, ilk yardımcılar Temel Yaşam Desteği uygulamalarını yapacaklardır. Kurtarıcı nefes verdikten sonra hava gitmiyorsa tıkanıklık olduğu düşünülür, ilk yardımcı ağız içinde yabancı cisim olup olmadığını kontrol etmeli, yabancı cisim görüyorsa çıkarmalıdır.
+
+
+### Bebeklerde Tam Tıkanıklık Olan Hava Yolunun Açılması
+- Bebek ilk yardımcının bir kolu üzerine ters olarak yatırılır,
+- Başparmak ve diğer parmakların yardımıyla bebeğin çenesi kavranarak boynundan tutulur ve yüzüstü pozisyonda öne doğru eğilir,
+- Baş gergin ve gövdesinden aşağıda bir pozisyonda tutulur,
+- 5 kez el bileğinin iç kısmı ile bebeğin sırtına kürek kemiklerinin arasına hafifçe vurulur,
+- Diğer kolun üzerine başı elle kavranarak sırtüstü çevrilir,
+- Yabancı cismin çıkıp çıkmadığına bakılır,
+- Çıkmadıysa başı gövdesinden aşağıda olacak sırtüstü şekilde tutulur,
+- 5 kez iki parmakla göğüs kemiğinin alt kısmından karnın üs kısmına baskı uygulanır,
+- Yabancı cisim çıkana kadar devam edilir,
+- Tıbbi yardım istenir (112).
+
+*Bebek çok küçük ise ve karından baskı uygulanamıyorsa yukarıdaki uygulamalar yapılır. Ancak diğer hallerde bebeklerde yapılan uygulamalar, bilinci kapalı erişkinlerde yapılan Heimlich Manevrası uygulamaları ile aynıdır.*
+
+### Kısmi Tıkanıklık Olan Kişilerde Nasıl İlk Yardım Uygulanır?
+- Eğer kişinin hava yolunda yeterli hava giriş çıkışı mevcutsa, kazazede öksürmeye teşvik edilmeli, yakından izlenmeli ve başka bir girişimde bulunulmamalıdır. Kazazedenin henüz ayakta durabildiği bu dönemde onun arka tarafında yer alınmalıdır.
+- Bu durumda, kazazede öncelikle bulunduğu pozisyonda bırakılmalıdır.
+- Kazazedenin solunum ve öksürüğü zayıflarsa ya da kaybolursa ve morarma saptanırsa derhal girişimde bulunulmalıdır.
+- Belirgin bir yabancı cisim, yerinden çıkmış veya gevşemiş takma dişleri varsa bunlar yerinden çıkarılır.
+- Eğer yabancı cisim görülemiyorsa ve hastanın durumu kötüye gidiyorsa yukarıda tam tıkanmada anlatılan uygulamalara başlanır.
+
+## 4-Kanamalarda İlk Yardım
+
+### Kanama Nedir?
+Damar bütünlüğünün bozulması sonucu kanın damar dışına (vücudun içine veya dışına doğru) doğru akmasıdır. Kanamanın ciddiyeti aşağıdaki durumlara bağlıdır:
+- Kanamanın hızı,
+- Vücutta kanın aktığı bölge,
+- Kanama miktarı,
+- Kişinin fiziksel durumu ve yaşı.
+
+### Kaç Çeşit Kanama Vardır?
+Vücutta kanın aktığı bölgeye göre 3 çeşit kanama vardır:
+- **Dış kanamalar:** Kanama yaradan vücut dışına doğru olur.
+- **İç kanamalar:** Kanama vücut içine olduğu için gözle görülemez.
+- **Doğal deliklerden olan kanamalar:** Kulak, burun, ağız, anüs, üreme organlarından olan kanamalardır.
+
+**Damar Tipine Göre Kanama Çeşitleri:**
+- **Atardamar (arter) kanamaları:** Kalp atımları ile uyumlu olarak kesik kesik akar ve açık renklidir.
+- **Toplardamar (ven) kanamaları:** Koyu renkli ve sızıntı şeklindedir.
+- **Kılcal damar kanaması:** Küçük kabarcıklar şeklindedir.
+
+*Kanamanın değerlendirilmesinde, şok belirtilerinin izlenmesi çok önemlidir.*
+
+### Vücutta Baskı Uygulanacak Noktalar Nelerdir?
+Atardamar kanamalarında kan basınç ile fışkırır tarzda olur ve kısa zamanda çok kan kaybedilir. Bu tür kanamalarda kanayan yer üzerine veya kanayan yere yakın olan bir üst atardamar bölgesine baskı uygulanır. Belirlenmiş baskı noktaları:
+1) **Boyun:** Boyun atardamarı (şah damarı) baskı yeri
+2) **Köprücük kemiği üzeri:** Kol atardamarı baskı yeri
+3) **Koltukaltı:** Kol atardamarı baskı yeri
+4) **Kolun üst bölümü:** Kol atardamarı baskı yeri
+5) **Kasık:** Bacak atardamarı baskı yeri
+6) **Uyluk:** Bacak atardamarı baskı yeri
+
+
+
+### Kanamalarda İlk Yardım Uygulamaları
+
+### Dış Kanamalarda İlk Yardım:
+- İlk yardımcı kendini tanıtır ve hasta yaralı sakinleştirilir.
+- Hasta/ yaralı sırt üstü yatırılır.
+- Hasta/yaralının durumu değerlendirilir (ABC).
+- Tıbbi yardım istenir (112).
+- Yara ya da kanama değerlendirilir.
+- Kanayan yer üzerine temiz bir bezle bastırılır.
+- Kanama durmazsa ikinci bir bez koyarak basıncı arttırılır.
+- Gerekirse bandaj ile sararak basınç uygulanır.
+- Kanayan yere en yakın basınç noktasına baskı uygulanır.
+- Kanayan bölge yukarı kaldırılır.
+- Çok sayıda yaralı varsa, uzuv kopması varsa veya baskı noktaları yetersizse **boğucu sargı (turnike)** uygulanır.
+- Kanayan bölge dışarıda kalacak şekilde hasta/yaralının üstü örtülür.
+- Şok pozisyonu verilir.
+- Yapılan uygulamalar (turnike saati gibi) hasta üzerine yazılır.
+- Yaşam bulguları 2–3 dakikada bir değerlendirilir ve hızla sevk edilir.
+
+### İç Kanamalarda İlk Yardım:
+İç kanamalar; şiddetli travma, darbe, kırık veya silahla yaralanma nedeniyle oluşabilir.
+- Hasta/yaralının bilinci ve ABC’si değerlendirilir.
+- Tıbbi yardım istenir (112).
+- Üzeri örtülerek **ayakları 30 cm yukarı kaldırılır.**
+- Asla yiyecek ve içecek verilmez.
+- Hareket ettirilmez (özellikle kırık varsa).
+- Yaşamsal bulguları incelenir ve sağlık kuruluşuna sevki sağlanır.
+
+### Boğucu Sargı (Turnike) Uygulaması
+
+### Hangi Durumlarda Turnike Uygulanmalıdır?
+Turnike, kanamanın durdurulamadığı durumlarda başvurulacak en son uygulamadır:
+- Çok sayıda yaralı ve tek ilk yardımcı varsa.
+- Yaralı güç koşullarda bir yere taşınacaksa.
+- Uzuv kopması varsa.
+- Baskı noktalarına baskı uygulamak yeterli olmuyorsa.
+
+### Turnike Uygulamasında Dikkat Edilecek Hususlar:
+- Malzeme genişliği en az 8–10 cm olmalı (ip, tel gibi kesici maddeler kullanılmaz).
+- Sıkmak için tahta parçası, kalem gibi malzemeler kullanılabilir.
+- Kanama durana kadar sıkılır, fazlası sıkılmaz.
+- Turnike uygulanan bölgenin üzerine hiçbir şey örtülmez.
+- Uygulama saati yazılıp yaralının üzerine asılır.
+- Uzun süreli uygulamalarda **15-20 dakikada bir turnike gevşetilir.**
+- Turnike; kol ve uyluk gibi tek kemikli bölgelere uygulanır (önkol ve bacağa uygulanmaz, ancak uzuv kopması varsa uygulanabilir).
+
+### Boğucu Sargı (Turnike) Uygulama Tekniği:
+1) Geniş, esnemeyen bir sargı alınır ve uzuv etrafına sarılır.
+2) Kanamayı durduracak yeterlikte sıkı bir bağ atılır.
+3) Sargının içinden sert cisim (kalem vb.) geçirilir ve uzva paralel konuma getirilir.
+4) Kanama durana kadar sert cisim döndürülür.
+5) Sert cisim uzva dik konuma getirilerek sargı sabitlenir.
+6) Yaralının alnına ruj veya sabit kalemle “turnike” veya “T” harfi yazılır.
+7) Turnike 15-20 dakika aralıklarla gevşetilir, sonra tekrar sıkılır.
+
+### Uzuv Kopması Durumunda:
+1) Kopan parça temiz, su geçirmez, ağzı kapalı bir plastik torbaya konur.
+2) Bu torba, içerisinde 1 ölçek suya 2 ölçek buz konulmuş ikinci bir torbanın/kovanın içine konur (Buzla direkt temas önlenmelidir).
+3) Torba üzerine hastanın adı yazılır ve en geç 6 saat içinde sağlık kuruluşuna sevki sağlanır.
+
+
+
+### Şok
+
+### Şok Nedir?
+Kalp-damar sisteminin yaşamsal organlara uygun oranda kanlanma yapamaması nedeniyle ortaya çıkan ve tansiyon düşüklüğü ile seyreden bir akut dolaşım yetmezliğidir.
+
+### Kaç Çeşit Şok Vardır?
+- **Kardiyojenik şok:** Kalp kökenli.
+- **Hipovolemik şok:** Sıvı eksikliği.
+- **Toksik şok:** Zehirlenme ile ilgili.
+- **Anaflaktik şok:** Alerjik.
+
+### Şok Belirtileri Nelerdir?
+- Kan basıncında düşme, hızlı ve zayıf nabız.
+- Hızlı ve yüzeysel solunum.
+- Ciltte soğukluk, solukluk ve nemlilik.
+- Endişe, huzursuzluk, baş dönmesi.
+- Dudak çevresinde solukluk ya da morarma.
+- Susuzluk hissi, bilinç seviyesinde azalma.
+
+### Şokta İlk Yardım Uygulamaları:
+- Güvenlik sağlanır, hasta sırt üstü yatırılır ve hava yolu açıklığı sağlanır.
+- Varsa kanama durdurulur.
+- **Şok pozisyonu verilir.**
+- Hasta sıcak tutulur, hareket ettirilmez.
+- 112 aranır ve psikolojik destek sağlanır.
+
+### Şok Pozisyonu Nasıl Verilir?
+- Hasta düz olarak sırt üstü yatırılır.
+- **Bacakları 30 cm kadar yukarı kaldırılarak** altına destek konulur.
+- Üzeri örtülerek ısıtılır.
+- 2–3 dakikada bir yaşam bulguları değerlendirilir.
+
+
+
+### Doğal Deliklerden Çıkan Kanamalarda İlk Yardım
+
+### Burun Kanaması:
+- Hasta sakinleştirilir ve oturtulur.
+- Başı hafifçe öne eğilir.
+- **Burun kanatları 5 dakika süre ile sıkılır.**
+
+### Kulak Kanaması:
+- Kanama hafifse temiz bir bezle temizlenir.
+- Ciddi ise kulağı tıkamadan bezle kapatılır.
+- Bilinci yerindeyse sırt üstü yatırılır; bilinçsiz ise **kanayan kulak üzerine yan yatırılır.**
+
+### Kanamalarda Üçgen Bandaj Uygulaması
+Üçgen bandaj; elde, ayakta, dizde, göğüste ve kalçada sargı veya askı olarak kullanılır. Uçlar vücut parçasına göre çaprazlanarak düğümlenir.
+
+
+## 5-Yaralanmalarda İlk Yardım
+
+### Yara Nedir?
+Bir travma sonucu deri ya da mukozanın bütünlüğünün bozulmasıdır. Aynı zamanda kan damarları, adale ve sinir gibi yapılar etkilenebilir. Derinin koruma özelliği bozulacağından enfeksiyon riski artar.
+
+### Kaç Çeşit Yara Vardır?
+- **Kesik yaralar:** Bıçak, çakı, cam gibi kesici aletlerle oluşur. Genellikle basit yaralardır. Derinlikleri kolay belirlenir.
+- **Ezikli yaralar:** Taş yumruk ya da sopa gibi etkenlerin şiddetli olarak çarpması ile oluşan yaralardır. Yara kenarları eziktir. Çok fazla kanama olmaz, ancak doku zedelenmesi ve hassasiyet vardır.
+- **Delici yaralar:** Uzun ve sivri aletlerle oluşan yaralardır. Yüzey üzerinde derinlik hakimdir. Aldatıcı olabilir tetanos tehlikesi vardır.
+- **Parçalı yaralar:** Dokular üzerinde bir çekme etkisi ile meydana gelir. Doku ile ilgili tüm organ, saçlı deride zarar görebilir.
+- **Kirli (enfekte) yaralar:** Mikrop kapma ihtimali olan yaralardır. Enfeksiyon riski yüksek yaralar şunlardır:
+    - Gecikmiş yaralar (6 saatten fazla)
+    - Dikişleri ayrılmış yaralar
+    - Kenarları muntazam olmayan yaralar
+    - Çok kirli ve derin yaralar
+    - Ateşli silah yaraları
+    - Isırma ve sokma ile oluşan yaralar.
+
+### Yaraların Ortak Belirtileri Nelerdir?
+- Ağrı
+- Kanama
+- Yara kenarının ayrılması
+
+### Yaralanmalarda İlk Yardım Nasıl Olmalıdır?
+- Yaşam bulguları değerlendirilir (ABC).
+- Yara yeri değerlendirilir.
+- Kanama durdurulur.
+- Üzeri kapatılır.
+- Sağlık kuruluşuna gitmesi sağlanır.
+- Tetanos konusunda uyarıda bulunulur.
+- **Yaradaki yabancı cisimlere dokunulmamalıdır!**
+
+### Ciddi Yaralanmalar Nelerdir?
+- Kenarları birleşmeyen veya 2 - 3 cm olan yaralar.
+- Kanaması durdurulamayan yaralar.
+- Kas veya kemiğin göründüğü yaralar.
+- Delici aletlerle oluşan yaralar.
+- Yabancı cisim saplanmış olan yaralar.
+- İnsan veya hayvan ısırıkları.
+- Görünürde iz bırakma ihtimali olan yaralar.
+
+### Ciddi Yaralanmalarda İlk Yardım Nasıl Olmalıdır?
+- Yaraya saplanan yabancı cisimler çıkarılmaz.
+- Yarada kanama varsa durdurulur.
+- Yara içi kurcalanmamalıdır.
+- Yara temiz bir bezle örtülür (nemli bir bez).
+- Yara üzerine bandaj uygulanır.
+- Tıbbi yardım istenir (112).
+
+### Delici Göğüs Yaralanmalarında Ne Gibi Sorunlar Görülebilir?
+Göğsün içine giren cisim, akciğer zarı ve akciğeri yaralar. Bunun sonucunda şu belirtiler görülebilir:
+- Yoğun ağrı
+- Solunum zorluğu
+- Morarma
+- Kan tükürme
+- **Açık pnömotoraks:** Göğüsteki yarada nefes alıyor görüntüsü.
+
+### Delici Göğüs Yaralanmalarında İlk Yardım Nasıl Olmalıdır?
+- Hasta/yaralının bilinç kontrolü yapılır.
+- Hasta/yaralının yaşam bulguları değerlendirilir (ABC).
+- Yara üzerine plastik poşet, naylon vb. sarılmış bir bezle kapatılır.
+- Nefes alma sırasında yaraya hava girmesini engellemek, nefes verme sırasında havanın dışarı çıkmasını sağlamak için yara üzerine konan bezin **bir ucu açık bırakılır.**
+- Hasta/yaralı bilinci açık ise yarı oturur pozisyonda oturtulur.
+- Ağızdan hiçbir şey verilmez.
+- Yaşam bulguları sık sık kontrol edilir.
+- Açık pnömotoraksta şok ihtimali çok yüksektir; şok önlemleri alınmalıdır.
+- Tıbbi yardım istenir (112).
+
+
+
+### Delici Karın Yaralanmalarında Ne Gibi Sorunlar Olabilir?
+- Karın bölgesindeki organlar zarar görebilir.
+- İç ve dış kanama ve buna bağlı şok oluşabilir.
+- Karın tahta gibi sert ve çok ağrılı ise durum ciddidir.
+- Bağırsaklar dışarı çıkabilir.
+
+### Delici Karın Yaralanmalarında İlk Yardım Nasıl Olmalıdır?
+- Hasta/yaralının bilinç kontrolü yapılır ve yaşam bulguları kontrol edilir.
+- **Dışarı çıkan organlar içeri sokulmaya çalışılmaz**, üzerine geniş ve nemli temiz bir bez örtülür.
+- Bilinç yerinde ise sırt üstü pozisyonda **bacaklar bükülmüş olarak** yatırılır.
+- Isı kaybını önlemek için üzeri örtülür.
+- Ağızdan yiyecek ya da içecek bir şey verilmez.
+- Yaşam bulguları sık sık izlenir ve tıbbi yardım istenir (112).
+
+
+
+### Kafatası ve Omurga Yaralanmaları Neden Önemlidir?
+Merkezi sinir sistemi etkilenebilir. Bel kemiğindeki yaralanmalarda omurgada ani sıkışma ya da ayrılma meydana gelebilir. Trafik kazalarındaki ölümlerin %80’i kafatası ve omurga yaralanmalarından kaynaklanmaktadır.
+
+### Kafatası Yaralanmaları Çeşitleri Nelerdir?
+- **Saçlı deride yaralanmalar:** Çok fazla miktarda kanama olur, öncelikle kanama durdurulmalıdır.
+- **Kafatası, beyin yaralanmaları:** Kafatası kırıklarında beyin zedelenmesi kemiğin kırılmasından daha önemlidir.
+- **Yüz yaralanmaları:** Solunum etkilenebilir, duyu organları zarar görebilir.
+- **Omurga (bel kemiği) yaralanmaları:** En çok zarar gören bölge bel ve boyun bölgesidir. Kazalarda en çok boyun etkilenir.
+
+### Kafatası ve Omurga Yaralanmalarının Nedenleri ve Belirtileri
+**Nedenler:** Yüksekten düşme, baş/gövde yaralanması, trafik kazaları, spor kazaları, göçük altında kalma.
+**Belirtiler:**
+- Bilinç düzeyinde/hafızada değişimler.
+- Baş, boyun ve sırtta ağrı.
+- El ve parmaklarda karıncalanma ya da his kaybı.
+- Vücudun herhangi bir yerinde hareket kaybı.
+- Baş veya bel kemiğinde şekil bozukluğu.
+- Burun ve kulaktan beyin omurilik sıvısı (BOS) ve kan gelmesi.
+- Kulak ve göz çevresinde morluk.
+
+*Not: Hiçbir belirti yoksa bile; düşme vakaları, trafik kazaları ve bilinci kapalı tüm yaralılar kafa/omurga yaralanması varsayılmalıdır.*
+
+### Kafatası ve Omurga Yaralanmalarında İlk Yardım Nasıl Olmalıdır?
+- Bilinç kontrolü ve yaşam bulguları değerlendirilir.
+- Hemen tıbbi yardım istenir (112).
+- Bilinci açıksa hareket etmemesi sağlanır.
+- **Baş – boyun - gövde ekseni bozulmamalıdır.**
+- Herhangi bir tehlike söz konusu ise düz pozisyonda sürüklenir.
+- Taşıma ve sevk sırasında sarsıntıya maruz kalmamalıdır.
+- Asla yalnız bırakılmamalıdır.
+
+
+## Yanık, Sıcak Çarpması ve Donmada İlk Yardım
+
+### Yanık Nedir?
+Herhangi bir ısıya maruz kalma sonucu oluşan doku bozulmasıdır. Yanık; genellikle sıcak su veya buhar teması, sıcak katı maddelerle temas, asit/alkali gibi kimyasal maddelerle temas, elektrik akımı etkisi ya da radyasyon nedeni ile de oluşabilir.
+
+### Yanık Çeşitleri Nelerdir?
+1) **Fiziksel yanıklar:** Isı, elektrik, ışın, sürtünme ve donma sonucu oluşan yanıklar.
+2) **Kimyasal yanıklar:** Asit alkali madde ile oluşan yanıklar.
+
+### Yanığın Ciddiyetini Belirleyen Faktörler Nelerdir?
+- Derinlik
+- Yaygınlık
+- Bölge
+- Enfeksiyon riski
+- Yaş
+- Solunum yoluyla görülen zarar
+- Önceden var olan hastalıklar
+
+### Yanıkların Derecelendirilmesi
+- **1. derece yanık:** Deride kızarıklık, ağrı, yanık bölgede ödem vardır. Yaklaşık 48 saatte iyileşir.
+- **2. derece yanık:** Deride içi su dolu kabarcıklar (bül) vardır. Ağrılıdır. Derinin kendini yenilemesi ile kendi kendine iyileşir.
+- **3. derece yanık:** Derinin tüm tabakaları etkilenmiştir (kaslar, sinirler ve damarlar). Beyaz ve kara yaradan siyah renge kadar aşamaları vardır. Sinirler zarar gördüğü için ağrı yoktur.
+
+### Yanığın Vücuttaki Olumsuz Etkileri
+Yanık, derinliği, yaygınlığı ve oluştuğu bölgeye bağlı olarak organ ve sistemlerde işleyiş bozukluğuna yol açar. Ağrı ve sıvı kaybına bağlı olarak şok meydana gelir. Hasta/yaralının kendi vücudunda bulunan mikrop ve toksinlerle enfeksiyon oluşur.
+
+### Isı İle Oluşan Yanıklarda İlk Yardım
+1) Kişi hala yanıyorsa paniğe engel olunur, koşması engellenir.
+2) Hasta/yaralının üzeri battaniye ya da bir örtü ile kapatılır ve yuvarlanması sağlanır.
+3) Yaşam belirtileri değerlendirilir (ABC).
+4) Solunum yolunun etkilenip etkilenmediği kontrol edilir.
+5) Yanmış alandaki deriler kaldırılmadan giysiler çıkarılır.
+6) Yanık bölge en az 20 dakika çeşme suyu altında tutulur (yanık yüzeyi büyükse ısı kaybı çok olacağından önerilmez).
+7) Ödem oluşabileceği düşünülerek yüzük, bilezik, saat gibi eşyalar çıkarılır. Takılan yerler varsa kesilir.
+8) Su toplamış yerler patlatılmaz.
+9) Yanık üzerine ilaç ya da yanık merhemi gibi maddeler sürülmemelidir.
+10) Yanık üzeri temiz bir bezle örtülür ve hasta battaniye ile örtülür.
+11) Yanık bölgeler birlikte bandaj yapılmamalıdır.
+12) Yanık geniş ve sağlık kuruluşu uzaksa, hastanın kusması yoksa ve bilinci yerindeyse sıvı kaybını önlemek için ağızdan sıvı (1 litre su - 1 çay kaşığı karbonat - 1 çay kaşığı tuz karışımı) verilir.
+13) Tıbbi yardım istenir (112).
+
+### Kimyasal Yanıklarda İlk Yardım
+- Deriyle temas eden kimyasal maddenin en kısa sürede deriyle teması kesilmelidir.
+- Bölge bol tazyiksiz suyla, en az 15–20 dakika yumuşak bir şekilde yıkanmalıdır.
+- Giysiler çıkarılmalı ve hasta/yaralı örtülmelidir.
+- Tıbbi yardım istenmelidir (112).
+
+### Elektrik Yanıklarında İlk Yardım
+- Hasta/yaralıya dokunmadan önce elektrik akımı kesilmelidir. Akımı kesme imkanı yoksa tahta çubuk ya da ip gibi iletken olmayan bir cisimle temas kesilmelidir.
+- Hasta/yaralının ABC’si değerlendirilmelidir.
+- **Hasta/yaralıya kesinlikle su ile müdahale edilmemelidir.**
+- Hasta/yaralı hareket ettirilmemelidir.
+- Hasar gören bölgenin üzeri temiz bir bezle örtülmeli ve 112 aranmalıdır.
+
+## Sıcak Çarpması
+
+### Sıcak Çarpması Belirtileri Nelerdir?
+Yüksek derece ısı ve nem sonucu vücut ısısının ayarlanamaması ile ortaya çıkar:
+- Adale krampları
+- Güçsüzlük, yorgunluk, baş dönmesi
+- Davranış bozukluğu, sinirlilik
+- Solgun ve sıcak deri
+- Bol terleme (daha sonra azalır)
+- Mide krampları, kusma, bulantı
+- Bilinç kaybı, hayal görme
+- Hızlı nabız
+
+### Sıcak Çarpmasında İlk Yardım
+1) Hasta serin ve havadar bir yere alınır.
+2) Giysiler çıkarılır.
+3) Sırt üstü yatırılarak, kol ve bacaklar yükseltilir.
+4) Bulantısı yoksa ve bilinci açıksa su ve tuz kaybını gidermek için 1 litre su - 1 çay kaşığı karbonat - 1 çay kaşığı tuz karışımı sıvı ya da soda içirilir.
+
+### Sıcak Çarpmasında Risk Grupları ve Korunma Önlemleri
+**Risk Grupları:** Kalp, tansiyon, diyabet, kanser ve böbrek hastaları; 65 yaş üstü ve 5 yaş altı kişiler; hamileler; aşırı kilolu veya zayıf kişiler.
+**Korunma Önlemleri:**
+- Şapka, güneş gözlüğü ve şemsiye kullanılmalıdır.
+- Mevsim şartlarına uygun, terletmeyen, açık renkli giysiler giyilmelidir.
+- Bol miktarda sıvı tüketilmeli ve vücut temiz tutulmalıdır.
+- Direkt güneş ışığında kalınmamalı, kapalı mekanlar havalandırılmalıdır.
+
+## Donmalarda İlk Yardım
+
+### Donuk Belirtileri ve Dereceleri
+- **1. Derece:** Deride solukluk, soğukluk hissi, uyuşukluk, halsizlik, ardından kızarıklık ve iğnelenme.
+- **2. Derece:** Gerginlik hissi, ödem, şişkinlik, ağrı ve içi su dolu kabarcıklar (bül). İyileşirken siyah kabuklara dönüşür.
+- **3. Derece:** Dokularda geri dönülmez hasar. Canlı deriden kesin hatlarla ayrılan siyah bir bölge oluşur.
+
+### Donukta İlk Yardım
+1) Hasta/yaralı ılık bir ortama alınır, sakinleştirilir ve kesin istirahata alınır.
+2) Kuru giysiler giydirilir ve sıcak içecekler verilir.
+3) Su toplamış bölgeler patlatılmaz, üstü temiz bezle örtülür.
+4) **Donuk bölge ovulmaz**, kendi kendine ısınması sağlanır.
+5) El ve ayaklar doğal pozisyonda tutulur (büzülmüş uzuvlar açılmaya çalışılmaz).
+6) Isınma sonrası hissizlik sürüyorsa bezle bandaj yapılır ve uzuvlar yukarı kaldırılır.
+7) Tıbbi yardım istenir (112).
+
+
+## 7-Kırık, Çıkık ve Burkulmalarda İlk Yardım
+
+### Kırık Nedir?
+Kemik bütünlüğünün bozulmasıdır. Kırıklar darbe sonucu ya da kendiliğinden oluşabilir. Yaşlılık ile birlikte kendiliğinden kırık oluşma riski de artar.
+
+### Kırık Çeşitleri Nelerdir?
+- **Kapalı kırık:** Kemik bütünlüğü bozulmuştur ancak deri sağlamdır.
+- **Açık kırık:** Deri bütünlüğü bozulmuştur. Kırık uçları dışarı çıkabilir. Beraberinde kanama ve enfeksiyon tehlikesi taşırlar.
+
+### Kırık Belirtileri Nelerdir?
+- Hareket ile artan ağrı
+- Şekil bozukluğu ve hareket kaybı
+- Ödem ve kanama nedeniyle morarma
+- *Not: Ağrılı bölgelerin tespiti için elle muayene gereklidir.*
+
+### Kırığın Yol Açabileceği Olumsuz Durumlar
+- Kırık yakınındaki damar, sinir ve kaslarda yaralanma/sıkışma (Nabız alınamaması, solukluk, soğukluk).
+- Parçalı kırıklarda kanamaya bağlı şok.
+
+### Kırıklarda İlk Yardım Nasıl Olmalıdır?
+1) Hayatı tehdit eden yaralanmalara öncelik verilir.
+2) Hasta/yaralı hareket ettirilmez, sıcak tutulur.
+3) Kol etkilenmişse yüzük ve saat gibi eşyalar (ödem riskine karşı) çıkarılır.
+4) **Tespit ve sargı yapılırken parmaklar görünecek şekilde açıkta bırakılır.** Renk, hareket ve duyarlılık kontrol edilir.
+5) Kırık şüphesi olan bölge, bir alt ve bir üst eklemleri de içine alacak şekilde sert malzemelerle (sopa, tahta, karton) tespit edilir.
+6) Açık kırıklarda, tespitten önce yara temiz bir bezle kapatılmalıdır.
+7) Kırık bölgede sık aralıklarla nabız, deri rengi ve ısısı kontrol edilir.
+8) Kol ve bacaklar yukarıda tutulur ve 112 aranır.
+
+
+
+### Burkulma Nedir ve İlk Yardımı Nasıl Yapılır?
+**Tanım:** Eklem yüzeylerinin anlık olarak ayrılmasıdır. Zorlamalar sonucu oluşur.
+**Belirtiler:** Ağrı, kızarma, şişlik ve işlev kaybı.
+**İlk Yardım:**
+- Sıkıştırıcı bir bandajla eklem tespit edilir.
+- Şişliği azaltmak için bölge yukarı kaldırılır.
+- Hareket ettirilmez ve 112 aranır.
+
+### Çıkık Nedir ve İlk Yardımı Nasıl Yapılır?
+**Tanım:** Eklem yüzeylerinin kalıcı olarak ayrılmasıdır. Kendiliğinden normal konumuna dönemez.
+**Belirtiler:** Yoğun ağrı, şişlik, kızarıklık, işlev kaybı ve eklem bozukluğu.
+**İlk Yardım:**
+- Eklem aynen bulunduğu şekilde tespit edilir.
+- **Çıkık yerine oturtulmaya çalışılmaz.**
+- Ağızdan hiçbir şey verilmez.
+- Bölgede nabız, deri rengi ve ısısı kontrol edilir; 112 aranır.
+
+## Kırık, Çıkık ve Burkulmalarda Tespit İşlemleri
+
+### Tespit Sırasında Dikkat Edilmesi Gereken Hususlar
+- Yaralı bölge sabit tutulmalı ve nasıl bulunduysa öyle tespit edilmelidir (düzeltilmeye çalışılmaz).
+- Yara varsa üzeri temiz bir bezle kapatılmalıdır.
+- Tespit edilecek bölge önce yumuşak malzeme ile kaplanmalıdır.
+- Tespit; kırık, çıkık ve burkulmanın üstündeki ve altında kalan eklemleri de içermelidir.
+
+### Üst Ekstremite (Kol) Tespit Yöntemleri
+- **Kol ve Köprücük Kemiği:** Koltuk altına yumuşak malzeme konur. El, dirsek hizasında bükülü olarak göğse yerleştirilir ve üçgen sargı ile boyuna asılır. Geniş bir bandajla kol gövdeye sabitlenir.
+- **Pazı Kemiği:** Omuz ve dirseği içine alan sert tespit malzemeleri kullanılır. Kol askısı takılır ve gövdeye sabitlenir.
+- **Dirsek Kırığı:** Gergin bulunduysa gergin, bükülmüş bulunduysa bükülmüş pozisyonda (kol askısı ile) tespit edilir.
+- **Ön Kol, Bilek ve El:** Üçgen kol askısı ile tespit edilir. Sert malzeme kullanılacaksa parmak diplerinden dirseğe kadar içten ve dıştan desteklenir.
+
+
+
+### Alt Ekstremite (Bacak) Tespit Yöntemleri
+- **Pelvis (Kalça) Kemiği:** Her iki bacak arasına dolgu malzemesi konur. Bilekler, dizler ve kalça hizasından bandajlarla bağlanarak bacaklar birbirine sabitlenir.
+- **Uyluk Kemiği:** Sert tespit malzemesi koltuk altından ayağa kadar yerleştirilir. Doğal boşluklar kullanılarak 7 kumaş şeritle bağlanır. Malzeme yoksa sağlam bacak destek olarak kullanılır.
+- **Diz Kapağı:** Bacaklar birleştirilerek veya kalçadan ayağa kadar uzanan sert bir tabla üzerine yatırılarak tespit edilir.
+- **Kaval Kemiği:** Kasıktan ayağa (içten) ve kalçadan ayağa (dıştan) sert malzemelerle tespit edilir. Bilek hizası "8" şeklinde bağlanır.
+- **Bilek ve Ayak:** Ayakkabılar çıkarılmadan bağları çözülür. Her iki ayak "8" şeklinde bir bandajla birbirine tespit edilir ve yukarıda tutulur.
+
+
+## 8-Bilinç Bozukluklarında İlk Yardım
+
+### Bilinç Bozukluğu ve Bilinç Kaybı Nedir?
+Beynin normal faaliyetlerindeki bir aksama nedeni ile uyku halinden başlayarak (**bilinç bozukluğu**), hiçbir uyarıya cevap vermeme haline kadar giden (**bilinç kaybı**) bilincin kısmen ya da tamamen kaybolması halidir.
+
+- **Bayılma (Senkop):** Kısa süreli, yüzeysel ve geçici bilinç kaybıdır. Beyne giden kan akışının azalması sonucu oluşur.
+- **Koma:** Yutkunma ve öksürük gibi reflekslerin ve dış uyarılara karşı tepkinin azalması ya da yok olması ile ortaya çıkan uzun süreli bilinç kaybıdır.
+
+### Bayılma ve Koma Nedenleri ile Belirtileri
+**Bayılma Nedenleri ve Belirtileri:**
+- **Nedenler:** Korku, aşırı heyecan, sıcak, yorgunluk, kapalı ortam, kirli hava, aniden ayağa kalkma, kan şekeri düşmesi.
+- **Belirtiler:** Baş dönmesi, baygınlık, yere düşme, bacaklarda uyuşma, bilinçte bulanıklık, yüzde solgunluk, üşüme, terleme, hızlı ve zayıf nabız.
+
+**Koma Nedenleri ve Belirtileri:**
+- **Nedenler:** Düşme veya şiddetli darbe (kafa travmaları), zehirlenmeler, aşırı alkol/uyuşturucu kullanımı, şeker hastalığı, karaciğer hastalıkları, havale.
+- **Belirtiler:** Yutkunma ve öksürük gibi tepkilerin kaybolması, sesli ve ağrılı dürtülere tepki olmaması, idrar ve gaita kaçırma.
+
+### Bilinç Bozukluğu Durumunda İlk Yardım
+**Kişi başının döneceğini hissederse:**
+- Sırt üstü yatırılır, **ayakları 30 cm kaldırılır.**
+- Sıkan giysiler gevşetilir ve dinlenmesi sağlanır.
+
+**Eğer kişi bayıldıysa:**
+- Sırt üstü yatırılarak ayakları 30 cm kaldırılır (Şok pozisyonu).
+- Solunum yolu açıklığı kontrol edilir ve korunur.
+- Sıkan giysiler gevşetilir.
+- **Kusma varsa yan pozisyonda tutulur.**
+- Etraftaki meraklılar uzaklaştırılır.
+
+**Bilinç kapalı ise:**
+- Hasta/yaralının yaşam bulguları değerlendirilir (ABC).
+- Hasta/yaralıya **koma pozisyonu** verilir.
+- Yardım çağrılır (112) ve tıbbi yardım gelene kadar solunum/nabız kontrol edilir.
+
+
+
+### Koma Pozisyonu (Yarı Yüzükoyun-Yan Pozisyon) Nasıl Verilir?
+1) Sesli veya omuzdan sarsarak bilinç kontrol edilir.
+2) Sıkan giysiler gevşetilir, ağız içi kontrol edilir.
+3) Bak-dinle-hisset ile solunum ve şah damarından nabız kontrol edilir.
+4) Hasta/yaralının döndürüleceği tarafa diz çökülür.
+5) Karşı tarafta kalan kolu karşı omzunun üzerine konur.
+6) Karşı taraftaki bacağı dik açı yapacak şekilde kıvrılır.
+7) İlkyardımcıya yakın kolu baş hizasında omuzdan yukarı uzatılır.
+8) Karşı taraf omuz ve kalçasından tutularak bir hamlede çevrilir.
+9) Üstteki bacak destek için kalça ve dizden bükülür, alttaki bacak hafif arkaya destek yapılır.
+10) Başı uzatılan kolun üzerine yan pozisyonda hafif öne eğik konur.
+11) 112 gelene kadar 3–5 dakikada bir solunum/nabız kontrol edilir.
+
+### Havale ve Çeşitleri
+Sinir sistemindeki elektriksel boşalmalar sonucu oluşur. Kontrol edilemeyen kasılmalar görülür.
+- **Ateş nedeniyle oluşan havale:** Genellikle 6 ay–6 yaş arası çocuklarda, vücut sıcaklığının 38°C'nin üstüne çıkmasıyla oluşur.
+- **Sara Krizi (Epilepsi):** Beyin zedelenmesi sonucu oluşan kronik bir hastalıktır. Açlık, uykusuzluk, yorgunluk krizleri tetikleyebilir.
+
+### Havalede İlk Yardım
+**Ateşli Havalede:**
+- Öncelikle hasta ıslak havlu ya da çarşafa sarılır.
+- Ateş düşmüyorsa oda sıcaklığında bir küvete sokulur ve 112 aranır.
+
+**Sara Krizinde (Epilepsi):**
+- Güvenlik önlemleri alınır, kriz kendi sürecini tamamlamaya bırakılır.
+- **Hasta bağlanmaya çalışılmaz, kilitlenmiş çene açılmaya çalışılmaz.**
+- Başının altına yumuşak bir malzeme konur, yaralayıcı eşyalar uzaklaştırılır.
+- Sıkan giysiler gevşetilir. Ağızdan yiyecek/içecek verilmez, madde koklatılmaz.
+
+### Kan Şekeri Düşüklüğü
+**Belirtiler (Aniden düşerse):** Korku, terleme, hızlı nabız, titreme, acıkma, yorgunluk, bulantı.
+**Belirtiler (Yavaş düşerse):** Baş ağrısı, görme bozukluğu, kafa karışıklığı, konuşma güçlüğü, şuur kaybı.
+
+**Kan Şekeri Düşüklüğünde İlk Yardım:**
+- Hastanın ABC’si değerlendirilir.
+- **Bilinci yerindeyse ağızdan şeker veya şekerli içecekler verilir.**
+- 15–20 dakikada belirtiler geçmiyorsa veya bilinci kapalıysa (koma pozisyonu verilerek) 112 aranır.
+
+### Göğüste Kuvvetli Ağrı (Kalp Spazmı ve Kalp Krizi)
+**Kalp Spazmı (Angina Pektoris):** Sıkıntı veya nefes darlığı olur. Ağrı genellikle 5-10 dakika sürer ve **istirahat ile durur.**
+**Kalp Krizi (Miyokart Enfarktüsü):** Ölüm korkusu ve yoğun sıkıntı vardır. Ağrı daha şiddetli ve uzun sürelidir, **istirahat ile geçmez.** Mide bulantısı ve kusma görülebilir.
+
+**Göğüs Ağrısında İlk Yardım:**
+1) Yaşamsal bulgular (ABC) kontrol edilir.
+2) Hasta dinlenmeye alınır ve sakinleştirilir.
+3) **Yarı oturur pozisyon verilir.**
+4) Kullandığı ilaçları varsa almasına yardım edilir.
+5) 112 aranır ve yol boyunca yaşam bulguları izlenir.
+
+
+## 9-Zehirlenmelerde İlk Yardım
+
+### Zehirlenme Nedir?
+Vücuda zehirli (toksik) bir maddenin girmesi sonucu normal fonksiyonların bozulmasıdır. Vücuda dışarıdan giren ve vücudun yaşamsal fonksiyonlarına zarar veren yabancı maddeler zehirli olarak kabul edilir.
+
+### Zehirlenme Hangi Yollarla Meydana Gelir?
+1) **Sindirim yoluyla:** En sık rastlanan yoldur. Ev/bahçe kimyasalları, zehirli mantarlar, bozuk besinler, ilaç ve aşırı alkol ile oluşur.
+2) **Solunum yoluyla:** Zehirli maddenin solunmasıyla oluşur. Karbonmonoksit (tüp kaçakları, şofben, kömür sobası), karbondioksit, klor, boya ve yapıştırıcılar ile oluşur.
+3) **Cilt yoluyla:** Zehirli maddenin deri aracılığı ile vücuda girmesidir. Böcek sokmaları, hayvan ısırıkları, ilaç enjeksiyonları, zirai ilaçlar ve saç boyalarının emilmesi ile oluşur.
+
+### Zehirlenmelerde Genel Belirtiler Nelerdir?
+- **Sindirim sistemi:** Bulantı, kusma, karın ağrısı, gaz, şişkinlik, ishal.
+- **Sinir sistemi:** Bilinç kaybı, havale, kaslarda ağrı ve kasılma, hareketlerde uyumsuzluk, şok belirtileri.
+- **Solunum sistemi:** Nefes darlığı, solunum durması, baş ağrısı, baş dönmesi, kulak çınlaması, ciltte kızarıklık veya morarma.
+- **Dolaşım sistemi:** Nabız bozukluğu, baş ağrısı, soğuk terleme, kalp durması.
+
+### Sindirim Yoluyla Zehirlenmede İlk Yardım
+1) Bilinç kontrolü yapılır.
+2) Ağız zehirli madde ile temas etmişse su ile çalkalanır; el teması varsa sabunlu su ile yıkanır.
+3) Yaşam bulguları değerlendirilir.
+4) **Asla kusturulmaya çalışılmaz!** Özellikle yakıcı maddelerin alındığı durumlarda hasta asla kusturulmamalıdır.
+5) Bilinç kaybı varsa koma pozisyonu verilir ve üstü örtülür.
+6) Tıbbi yardım istenir (112).
+7) Tıbbi müdahaleye yardımcı olmak için zehrin türü, miktarı ve zamanı kaydedilir.
+
+### Solunum Yolu İle Zehirlenmelerde İlk Yardım
+1) Hasta temiz havaya çıkarılır veya ortam havalandırılır (cam/kapı açılır).
+2) Yaşamsal belirtiler değerlendirilir (ABC).
+3) Hasta **yarı oturur pozisyonda** tutulur; bilinç kapalıysa koma pozisyonu verilir.
+4) Tıbbi yardım istenir (112).
+5) İlkyardımcı kendini korumak için ıslak bez veya maske kullanmalıdır.
+6) **Elektrik düğmeleri ve cihazlar kesinlikle kullanılmaz (patlama riski).**
+7) Yoğun duman varsa itfaiyeye (110) haber verilir.
+
+### Cilt Yolu İle Zehirlenmelerde İlk Yardım
+- Yaşam bulguları değerlendirilir.
+- Ellerin zehirli madde ile teması önlenmelidir.
+- Zehir bulaşmış giysiler hızla çıkartılır.
+- **Deri 15–20 dakika boyunca bol suyla yıkanmalıdır.**
+- Tıbbi yardım istenir (112).
+
+### Şofben Kazaları ve İlk Yardım
+Şofben kazaları genellikle ortamdaki oksijenin tükenmesine bağlı boğulmalardır. (LPG zehirli değildir ancak oksijeni tüketir).
+**İlk Yardım:**
+- Kişi hemen ortamdan uzaklaştırılır.
+- Hareket ettirilmez, yaşam bulguları (ABC) değerlendirilir.
+- Hava yolu açıklığı sağlanır ve 112 aranır.
+**Önlemler:** Banyo içeriden kilitlenmemeli, şofben bacaya bağlı olmalı ve ortam havalandırılmalıdır.
+
+### Karbonmonoksit Zehirlenmesi
+Egzoz gazları, kömür ısıtıcıları, mangal kömürleri ve derin çukurlarda bulunur. Renksiz, kokusuz ve havadan hafiftir.
+**Belirtiler:**
+- Aşırı yorgunluk, huzursuzluk, grip benzeri belirtiler.
+- Bulantı, kusma, baş dönmesi.
+- **Cilt ve tırnaklarda kısa süreli kiraz kırmızısı renk değişimi.**
+- Göğüs ağrısı, çarpıntı, solunum durması ve koma.
+**İlk Yardım:** Kişi ortamdan uzaklaştırılır, hareket ettirilmez, ABC değerlendirilir ve 112 aranır.
+
+
+## 10-Hayvan Isırmalarında İlk Yardım
+
+### Kedi ve Köpek Isırmalarında İlk Yardım
+- Hasta/yaralı yaşamsal bulgular yönünden değerlendirilir (ABC).
+- **Hafif yaralanmalarda:** Yara 5 dakika süreyle sabun ve soğuk suyla yıkanır.
+- Yaranın üstü temiz bir bezle kapatılır.
+- **Ciddi yaralanma ve kanama varsa:** Yaraya temiz bir bezle basınç uygulanarak kanama durdurulmalıdır.
+- Derhal tıbbi yardım istenmelidir (112).
+- Hasta kuduz ve/veya tetanos aşısı için uyarılmalıdır.
+
+### Arı Sokmaları
+**Belirtileri:** Acı, şişme, kızarıklık gibi kısa süreli lokal belirtiler olur. Çoklu sokmalar, nefes borusuna yakın bölgeler veya alerjik bünyeler için tehlikelidir.
+
+**İlk Yardım:**
+- Yaralı bölge yıkanır.
+- Derinin üzerinden görülüyorsa arının iğnesi çıkarılır.
+- **Soğuk uygulama yapılır.**
+- Eğer ağızdan sokmuşsa ve solunumu güçleştiriyorsa **buz emmesi** sağlanır.
+- Ağız içi sokmalarında ve alerji hikayesi olanlarda 112 aranır.
+
+### Akrep Sokmaları
+**Belirtileri:** Kuvvetli lokal reaksiyon (ağrı, ödem, iltihaplanma, kızarma, morarma), adale krampları, titreme, karıncalanma, huzursuzluk ve havale.
+
+**İlk Yardım:**
+- Sokmanın olduğu bölge hareket ettirilmez ve hasta yatar pozisyonda tutulur.
+- **Yaraya soğuk uygulama yapılır.**
+- Kan dolaşımını engellemeyecek şekilde bandaj uygulanır.
+- Yara üzerine hiçbir cerrahi girişim (kesme, emme vb.) yapılmaz.
+
+### Yılan Sokmaları
+**Belirtileri:**
+- **Lokal:** Morluk, iltihaplanma (1–2 hafta sürer).
+- **Genel:** Kusma, karın ağrısı, ishal, aşırı susuzluk, şok, kanama, kalp ritim bozukluğu ve solunum düzensizliği.
+
+**İlk Yardım:**
+- Hasta sakinleştirilip dinlenmesi sağlanır.
+- Yara su ile yıkanır.
+- Baskı yapabilecek takılar (yüzük, bilezik vb.) çıkarılır.
+- **Turnike uygulanmaz!** Kol ve bacaklarda ise yara üstünden dolaşımı engellemeyecek şekilde bandaj uygulanır.
+- Yara üzerine herhangi bir girişimde bulunulmaz (yara emilmez).
+- Soğuk uygulama yapılır, yaşamsal bulgular izlenir ve 112 aranır.
+
+
+
+### Deniz Canlıları Sokması
+**Belirtileri:** Kızarma, şişme, iltihaplanma, sıkıntı hissi, huzursuzluk, havale ve baş ağrısı.
+
+**İlk Yardım:**
+- Yaralı bölge hareket ettirilmez.
+- Batan diken varsa ve görünüyorsa çıkartılır.
+- **Etkilenen bölge ovulmamalıdır.**
+- **Sıcak uygulama yapılmalıdır** (Diğer sokmaların aksine deniz canlılarında toksinlerin yapısını bozmak için sıcak su/uygulama tercih edilir).
+
+
+## 11-Göz, Kulak Ve Buruna Yabancı Cisim Kaçmasında İlk Yardım
+
+### Göze Yabancı Cisim Kaçmasında İlk Yardım Nasıl Olmalıdır?
+Toz gibi küçük madde ise;
+- Göz ışığa doğru çevrilir ve alt göz kapağı içine bakılır,
+- Gerekirse üst göz kapağı açık tutulur,
+- Nemli temiz bir bezle çıkarılmaya çalışılır,
+- Hastaya gözünü kırpıştırması söylenir,
+- Göz ovulmamalıdır,
+- Çıkmıyorsa sağlık kuruluşuna gitmesi sağlanır.
+
+Bir cisim batması varsa ya da metal cisim kaçmışsa;
+- Gerekmedikçe hasta yerinden oynatılmaz,
+- Göze hiçbir şekilde dokunulmaz,
+- Tıbbi yardım istenir (112),
+- Hastanın göz uzmanı olan bir sağlık kuruluşuna gitmesi sağlanır.
+
+### Kulağa Yabancı Cisim Kaçmasında İlk Yardım Nasıl Olmalıdır?
+- Kesinlikle sivri ve delici bir cisimle müdahale edilmez,
+- Su değdirilmez,
+- Tıbbi yardım istenir (112).
+
+### Buruna Yabancı Cisim Kaçmasında İlk Yardım Nasıl Olmalıdır?
+- Burun duvarına bastırarak kuvvetli bir nefes verme ile cismin atılması sağlanır,
+- Çıkmazsa tıbbi yardım istenir (112).
+
+## 12-Boğulmalarda İlk Yardım
+
+### Boğulma Nedir?
+Boğulma, vücuttaki dokulara yeterli oksijen gitmemesi sonucu dokularda bozulma meydana gelmesidir.
+
+### Boğulma Nedenleri Nelerdir?
+- Bayılma ve bilinç kaybı sonucu dilin geriye kayması,
+- Nefes borusuna sıvı dolması,
+- Nefes borusuna yabancı cisim kaçması,
+- Asılma,
+- Akciğerlerin zedelenmesi,
+- Gazla zehirlenme,
+- Suda boğulma (*).
+
+(*) Suda boğulmalarda, boğulma sırasında nefes borusu girişinin kasılmasına bağlı olarak çok az miktarda su akciğerlere girer. Suda boğulanlarda özellikle soğuk havalarda 20–30 dakika geçse bile yapay solunum ve kalp mesajına başlanmalıdır. Suda boğulmalarda, ağızdan ağıza ya da ağızdan burna solunumun suda yaptırılması mümkündür ve bu uygulamaya su içerisinde iken başlanmalıdır. Bu uygulama derin sularda mümkün olmayabilir, bu nedenle hasta/yaralının hızla sığ suya doğru çekilmesi gerekir. Suya atlama sonucu, boğulma riskinin yanı sıra genel vücut travması ya da omurga kırıkları da akla gelmelidir. Bu nedenle suda, başın çok fazla arkaya itilmemesi gereklidir.
+
+### Boğulmalarda Genel Belirtiler Nelerdir?
+- Nefes almada güçlük,
+- Gürültülü, hızlı ve derin solunum,
+- Ağızda balgam toplanması ve köpüklenme,
+- Yüzde, dudaklarda ve tırnaklarda morarma,
+- Genel sıkıntı hali, cevaplarda isabetsizlik ve kararsızlık,
+- Bayılma.
+
+### Boğulmalarda Genel İlk Yardım İşlemleri Ne Olmalıdır?
+- Boğulma nedeni ortadan kaldırılır,
+- Bilinç kontrolü yapılır,
+- Hastanın yaşamsal bulguları değerlendirilir,
+- Temel yaşam desteği sağlanır,
+- Derhal tıbbi yardım istenir (112),
+- Yaşam bulguları izlenir.
+
+## 13-Hasta/ Yaralı Taşıma Teknikleri
+
+### Hasta/yaralı Taşınmasında Genel Kurallar Nelerdir?
+- Hasta/yaralı taşınmasında ilk yardımcı kendi sağlığını riske sokmamalıdır,
+- Gereksiz zorlama ve yaralanmalara engel olmak için aşağıdaki kurallara uygun davranmalıdır;
+- Hasta/yaralıya yakın mesafede çalışılmalı,
+- Daha uzun ve kuvvetli kas grupları kullanılmalı,
+- Sırtın gerginliğini korumak için dizler ve kalçalar bükülmeli (Omurilik yaralanmaları riskini azaltır),
+- Yerden destek alacak şekilde her iki ayağı da kullanarak biri diğerinden biraz öne yerleştirilmeli,
+- Kalkarken, ağırlığı kalça kaslarına vererek dizler en uygun biçimde doğrultulmalı,
+- Baş her zaman düz tutulmalı, homojen ve düzgün bir şekilde hareket ettirilmeli,
+- Yavaş ve düzgün adımlarla yürünmeli ve adımlar omuzdan daha geniş olmamalı,
+- Ağırlık kaldırırken karın muntazam tutulup kalça kasılmalı,
+- Omuzlar, leğen kemiğinin ve omuriliğin hizasında tutulmalı,
+- Yön değiştirirken ani dönme ve bükülmelerden kaçınılmalı,
+- Hasta/yaralı mümkün olduğunca az hareket ettirilmeli,
+- Hasta/yaralı baş-boyun-gövde ekseni esas alınarak en az 6 destek noktasından kavranmalı,
+- Tüm hareketleri yönlendirecek sorumlu bir kişi olmalı, bu kişi hareketler için gereken komutları (dikkat, kaldırıyoruz gibi) vermelidir. Bu kişi genellikle ağırlığın en fazla olduğu ve en fazla dikkat edilmesi gereken bölge olan baş ve boyun kısmını tutan kişi olmalı,
+- Hasta/yaralı taşınırken mükemmel bir ekip çalışması gerekmektedir.
+
+### Acil Taşıma Teknikleri Nelerdir?
+Genel bir kural olarak, hasta/yaralının yeri değiştirilmemeli ve dokunulmamalıdır. Olağanüstü bir tehlike söz konusuysa, taşıdığı her türlü riske rağmen acil taşıma zorunludur. En kısa sürede yaralılar güvenli bir yere taşınmalıdır.
+
+### Araç İçindeki Yaralıyı (Rentek) Taşıma Yöntemi
+DİKKAT: Araç içindeki yaralıyı (Rentek Manevrası) taşıma; kaza geçirmiş yaralı bir kişiyi eğer bir tehlike söz konusu ise omuriliğe zarar vermeden çıkarmada kullanılır. Bu uygulama solunum durması; yangın tehlikesi, patlama gibi tehlikeli durumlarda uygulanacaktır.
+1) Kaza ortamı değerlendirilir; patlama, yangın tehlikesi belirlenir, çevre ve ilk yardımcının kendi güvenliği sağlanır,
+2) Hasta/yaralının omuzlarına hafifçe dokunarak ve “iyi misiniz?” diye sorarak bilinci kontrol edilir, çevrede birileri varsa 112’yi araması istenir,
+3) Hasta/yaralının solunum yapıp yapmadığı gözlemlenir (göğüs hareketleri izlenir). Eğer solunum yok ise,
+4) Hasta/yaralının ayaklarının pedala sıkışmadığından emin olunur; emniyet kemeri açılır,
+5) Hasta/yaralıya yan tarafından yaklaşılır ve bir elle kolu diğer elle de çenesi kavranarak boynu tespit edilir (Hafif hareketle),
+6) Baş-boyun-gövde hizasını bozmadan araçtan dışarı çekilir,
+7) Hasta/yaralı yavaşça yere veya sedyeye yerleştirilir.
+
+
+
+### Sürükleme Yöntemleri Nelerdir?
+Hasta/yaralının sürüklenmesi, oldukça faydalı bir yöntemdir. Özellikle, çok kilolu ve iriyarı kişilerin taşınması gerekiyorsa; dar, basık ve geçiş güçlüğü olan bir yerden çıkarmalarda herhangi bir yaralanmaya neden olmamak için seçilebilecek bir yöntemdir. İlkyardımcının fiziksel kapasitesi göz önünde bulundurulmalıdır. Mümkünse battaniye kullanılmalıdır. Sürükleme yöntemleri şunlardır;
+- Ayak bileklerinden sürükleme,
+- Koltuk altından tutarak sürükleme.
+
+### Kısa Mesafede Süratli Taşıma Teknikleri Nelerdir?
+
+### 1- Kucakta Taşıma:
+Bilinci açık olan çocuklar ve hafif yetişkinler için kullanışlı bir yöntemdir. Bir ilk yardımcı tarafından uygulanır.
+- Bir elle yaralı dizlerinin altından tutularak destek alınır,
+- Diğer elle gövdenin ağırlığı yüklenerek sırtından kavranır,
+- Yaralıya kollarını ilk yardımcının boynuna dolaması söylenebilir. Bu yaralının kendini güvende hissetmesini sağlar,
+- Ağırlık dizlere verilerek kalkılır.
+
+### 2- İlk Yardımcının Omzundan Destek Alma:
+Hafif yaralı ve yürüyebilecek durumdaki hasta/yaralıların taşınmasında kullanılır. Bir ilk yardımcı tarafından uygulanır. Bu yöntem iki kişi ile de uygulanabilir.
+- Yaralının bir kolu ilk yardımcının boynuna dolanarak destek verilir,
+- İlk yardımcı boşta kalan kolu ile hasta/yaralının belini tutarak yardım eder.
+
+### 3- Sırtta Taşıma:
+Bilinçli hastaları taşımada kullanılır. Bir ilk yardımcı tarafından uygulanır.
+- İlk yardımcı hasta/yaralıya sırtı dönük olarak çömelir ve bacaklarını kavrar,
+- Hasta/yaralının kolları ilk yardımcının göğsünde birleştirilir,
+- Ağırlık dizlere verilerek hasta/yaralı kaldırılır.
+
+### 4- Omuzda Taşıma (İtfaiyeci Yöntemi):
+Yürüyemeyen ya da bilinci kapalı olan kişiler için kullanılır. Bir ilk yardımcı tarafından uygulanır. İlk yardımcının bir kolu boşta olacağından merdiven ya da bir yerden rahatlıkla destek alınabilir.
+- İlk yardımcı sol kolu ile omzundan tutarak hasta/yaralıyı oturur duruma getirir,
+- Çömelerek sağ kolunu hasta/yaralının bacaklarının arasından geçirir,
+- Hasta/yaralının vücudunu sağ omzuna alır,
+- Sol el ile hasta/yaralının sağ elini tutar, ağırlığı dizlerine vererek kalkar,
+- Hasta/yaralının önde boşta kalan bileği kavranarak hızla olay yerinden uzaklaştırılır.
+
+
+
+### 5- İki İlk Yardımcı İle Ellerin Üzerinde Taşıma (Altın Beşik Yöntemi):
+Hasta/yaralının ciddi bir yaralanması yoksa ve yardım edebiliyorsa iki, üç, dört elle altın beşik yapılarak taşınır.
+- **İki elle:** İki ilk yardımcının birer eli boşta kalır, bu elleri birbirlerinin omzuna koyarlar, diğer elleri ile bileklerinden kavrayarak hasta/yaralıyı oturturlar.
+- **Üç elle:** Birinci ilk yardımcı bir eli ile ikinci ilk yardımcının omzunu kavrar, diğer eli ile ikinci ilk yardımcının el bileğini kavrar. İkinci ilk yardımcı bir el ile birinci ilk yardımcının bileğini, diğer eli ile de kendi bileğini kavrar.
+- **Dört elle:** İlk yardımcılar bir elleri ile diğer el bileklerini, öbür elleri ile de birbirlerinin bileklerini kavrarlar.
+
+### 6- Kollar ve Bacaklardan Tutarak Taşıma:
+Hasta/yaralı bir yerden kaldırılarak hemen başka bir yere aktarılacaksa kullanılır. İki ilk yardımcı tarafından uygulanır.
+- İlk yardımcılardan biri sırtı hasta/yaralıya dönük olacak şekilde bacakları arasına çömelir ve elleri ile hasta/yaralının dizleri altından kavrar. İkinci ilk yardımcı hasta/yaralının baş tarafına geçerek kolları ile koltuk altlarından kavrar. Bu şekilde kaldırarak taşırlar.
+
+### 7- Sandalye İle Taşıma:
+Hasta/yaralının bilinçli olması gereklidir. Özellikle merdiven inip çıkarken çok kullanışlı bir yöntemdir. İki ilk yardımcı tarafından uygulanır.
+- Bir ilk yardımcı sandalyeyi arka taraftan, oturulacak kısma yakın bir yerden, diğer ilk yardımcı sandalyenin ön bacaklarını aşağı kısmından kavrayarak taşırlar.
+
+### Sedye Üzerine Yerleştirme Teknikleri Nelerdir?
+Sedye üzerine yerleştirme teknikleri şunlardır; Kaşık Tekniği, Köprü Tekniği, Karşılıklı Durarak Kaldırma Tekniği, Kütük Yuvarlama Tekniği.
+
+### 1- Kaşık Tekniği:
+Bu teknik hasta/yaralıya sadece bir taraftan ulaşılması durumunda üç ilk yardımcı tarafından uygulanır.
+- İlk yardımcılar hasta/yaralının tek bir yanında bir dizleri yerde olacak şekilde diz çökerler,
+- Hasta/yaralının elleri göğsünde birleştirilir,
+- Birinci ilk yardımcı baş ve omzundan, ikinci ilk yardımcı sırtının alt kısmı ve uyluğundan, üçüncü ilk yardımcı dizlerinin altından ve bileklerinden kavrar. Daha sonra kendi ellerini hasta/yaralının vücudun altından geçirerek kavrarlar,
+- Başını ve omzunu tutan birinci ilk yardımcının komutu ile tüm ilk yardımcılar aynı anda hasta/yaralıyı kaldırarak dizlerinin üzerine koyarlar,
+- Aynı anda tek bir hareketle hasta/yaralıyı göğüslerine doğru çevirirler,
+- Sonra uyumlu bir şekilde ayağa kalkar ve aynı anda düzgün bir şekilde sedyeye koyarlar.
+
+### 2- Köprü Tekniği:
+Hasta/yaralıya iki taraftan ulaşılması durumunda dört ilk yardımcı tarafından yapılır.
+- İlk yardımcılar bacaklarını açıp, hasta/yaralının üzerine hafifçe çömelerek yerleşirler,
+- Birinci ilk yardımcı başı koruyacak şekilde omuz ve ensesinden, ikinci ilk yardımcı kalçalarından, üçüncü ilk yardımcı da dizlerinin altından tutar,
+- Birinci ilk yardımcının komutu ile her üç ilk yardımcı hastayı kaldırırlar,
+- Dördüncü ilk yardımcı sedyeyi arkadaşlarının bacakları arasına iterek yerleştirir ve hasta/yaralı sedyenin üzerine konulur.
+
+### 3- Karşılıklı Durarak Kaldırma:
+Omurilik yaralanmalarında ve şüphesinde kullanılır. Üç ilk yardımcı tarafından uygulanır.
+- İki ilk yardımcı hasta/yaralının göğüs hizasında karşılıklı diz çökerler,
+- Üçüncü ilk yardımcı hasta/yaralının dizleri hizasında diz çöker,
+- Hasta/yaralının kolları göğsünün üzerinde birleştirerek, düz yatması sağlanır,
+- Baş kısımdaki ilk yardımcılar kollarını baş-boyun eksenini koruyacak şekilde hasta/yaralının sırtına yerleştirilir,
+- Hasta/yaralının dizleri hizasındaki üçüncü ilk yardımcı kollarını açarak hasta/yaralının bacaklarını düz olacak şekilde kavrar. Verilen komutla, tüm ilk yardımcılar hasta/yaralıyı düz olarak kaldırarak sedyeye yerleştirirler.
+
+### 4- Kütük Yuvarlama Tekniği:
+Bu teknik; baş-boyun ya da omurga yaralanmasından şüphelenilen tüm hastalara uygulanır. Amaç, hasta/yaralının bazı müdahaleler ve taşıma sırasında daha fazla zarar görmesini engellemektir. Uygulama sırasında dikkat edilmesi gereken husus, hasta/yaralının yan tarafına döndürülmesi sırasında baş-boyun ve omurganın aynı hizada tutulmasıdır. Bu tekniği uygun bir şekilde gerçekleştirebilmek için en az 2 (iki) kişi gereklidir. Ancak baş- boyun ya da omurga yaralanmasından şüphelenilen hastalarda ideal olanı en az 4 (dört) kişinin bulunmasıdır.
+- Hasta/yaralının başını tutmak ve tekniği yönlendirmek için 1 (bir) kişi,
+- Göğüs, karın ve alt uzuvları destekleyerek hastayı döndürmek için 2 (iki) kişi,
+- Planlanan faaliyeti (sedyenin yerleştirilmesi gibi) gerçekleştirmek için 1 (bir) kişi.
+
+Uygulamanın 4 (dört) kişi ile yapılışı ve hasta/yaralının sedye üzerine alınışı:
+1. Aşama: Hasta/yaralının başını tutacak olan ilk yardımcı hasta/yaralının baş kısmına geçer. Hasta/yaralıya tekniği açıklar ve hareketsiz kalmasını ister.
+2. Aşama: Her iki elinin avuç içlerini hasta/yaralının kulaklarının üzerine gelecek şekilde yerleştirir. Herhangi bir çekme, itme ya da döndürme hareketi uygulamadan baş ve boynu nötr (düz) pozisyonda tutar. Bu sırada başka bir ilk yardımcı hasta/yaralıya boyunluk takar ve boyunluğun tam oturduğundan emin olur.
+3. Aşama: Hasta/yaralının yan tarafında yer alan ve hastanın döndürülmesinde görev alacak yardımcılar hasta/yaralı hangi tarafa döndürülecek ise o tarafa geçerler. Bunun için bir tanesi hasta/yaralının göğüs hizasına, diğeri ise bacak hizasına geçip diz çöker. Eğer hasta/yaralının kollarından biri yaralanmış ise döndürme işlemi sağlam olan tarafa doğru yapılır.
+4. Aşama: Döndürme işlemine başlamadan önce göğüs hizasında yer alan ilk yardımcı hasta/yaralının yakın kolunu dizleri ile sabitleyerek yerinde tutar. Uzak olan kol ise herhangi bir yaralanma yoksa hasta/yaralının göğsünün üzerine yerleştirilir.
+5. Aşama: Göğüs hizasında yer alan ilk yardımcı, hasta/yaralının karşı taraftaki omuz ve kalçasından, bacak hizasında yer alan ilk yardımcı ise uyluk ve baldırından tutar. Mümkünse hasta/yaralının bacakları arasına yastık konur.
+6. Aşama: Herkes hazır olduğunda, baş tarafta yer alan ilk yardımcıdan gelen komutlara uyularak ve eş zamanlı olarak “3”, “2”, “1” şeklinde sayarken hasta/yaralı yan tarafına doğru döndürülür.
+7. Aşama: Döndürme sırasında hasta/yaralının baş ve boynu nötr (düz) pozisyonda tutulur.
+8. Aşama: Bu aşamada hasta/yaralının baştan ayağa kadar arka tarafı hızlı bir şekilde bir ilk yardımcı (tercihen 4. ilk yardımcı) tarafından yaralanmalar için incelenir.
+9. Aşama: Hasta/yaralı, döndürme işleminde yer alan ilk yardımcılar tarafından 30-45 derece bir açı ile tutulurken 4. ilk yardımcı hastanın altına sedye yerleştirir.
+10. Aşama: Baş tarafta yer alan ilk yardımcıdan gelen komutlara uyularak ve eş zamanlı olarak “3”, “2”, “1” şeklinde sayarken hasta/yaralı tekrar sedye üzerine gelecek şekilde sırt üstü pozisyona getirilir.
+
+
+
+### Sedye İle Taşıma Teknikleri Nelerdir?
+Sedye ile taşımada genel kurallar şunlardır;
+- Hasta/yaralı battaniye ya da çarşaf gibi bir malzeme ile sarılmalıdır,
+- Düşmesini önlemek için sedyeye bağlanmalıdır,
+- Başı gidiş yönünde olmalıdır,
+- Sedye daima yatay konumda olmalıdır,
+- Öndeki ilk yardımcı sağ, arkadaki ilk yardımcı sol ayağı ile yürümeye başlamalıdır (Sürekli değiştirilen adımlar sedyeye sağlam taşıma sağlar),
+- Daima sedye hareketlerini yönlendiren bir sorumlu olmalı ve komut vermelidir,
+- Güçlü olan ilk yardımcı hasta /yaralının baş kısmında olmalıdır.
+
+### 1- Sedyenin İki Kişi Tarafından Taşınması:
+- Her iki ilk yardımcı çömelirler, sırtları düz, bacakları kıvrık olacak şekilde sedyenin iki ucundaki iç kısımlarda dururlar,
+- Komutla birlikte sedyeyi kaldırırlar ve yine komutla dönüşümlü adımla yürümeye başlarlar,
+- Önde yürüyen yoldaki olası engelleri haber vermekle sorumludur.
+
+### 2- Sedyenin Dört Kişi Tarafından Taşınması:
+Yaralının durumu ağır ise ya da yol uzun, zor ve engelli ise sedye 4 kişi ile taşınmalıdır.
+- İlk yardımcıların ikisi hasta/yaralının baş, diğer ikisi ayak kısmında sırtları dik, bacakları bükülü olarak sedyenin yan kısımlarında çömelirler. Sedyenin sapından tutarlar ve yukarı komutu ile sedyeyi kaldırırlar,
+- Sedyenin sol tarafından tutan ilk yardımcılar sol, sağ tarafındakiler sağ adımlarıyla yürümeye başlarlar,
+- Dar bölgeden yürürken ilk yardımcılar sırtlarını sedyenin iç kısmına vererek yerleşirler,
+- Merdiven, yokuş inip çıkarken sedye mümkün olabilecek en yatay pozisyonda tutulmalıdır. Bunun için ayak tarafındakiler sedyeyi omuz hizasında, baş tarafındakiler uyluk hizasında tutmalıdır.
+
+### 3- Bir Battaniye İle Geçici Sedye Oluşturma:
+Tek bir battaniye ile sedye oluşturmada ise battaniye yere serilir kenarları rulo yapılır. Yaralı üzerine yatırılarak kısa mesafede güvenle taşınabilir.
+
+### 4- Bir Battaniye Ve İki Kirişle Geçici Sedye Oluşturma:
+Yeterli uzunlukta iki kiriş ile sedye oluşturmak mümkündür.
+- Bir battaniye yere serilir,
+- Battaniyenin 1/3'üne birinci kiriş yerleştirilir ve battaniye bu kirişin üzerine katlanır,
+- Katlanan kısmın bittiği yere yakın bir noktaya ikinci kiriş yerleştirilir,
+- Battaniyede kalan kısım bu kirişin üzerini kaplayacak şekilde kirişin üzerine doğru getirilir,
+- Hasta/yaralı bu iki kirişin arasında oluşturulan bölgeye yatırılır.
+
+
+"""

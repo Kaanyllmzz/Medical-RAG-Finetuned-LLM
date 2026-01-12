@@ -1,0 +1,4295 @@
+{
+  "REFUSAL_TEXT": "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum.",
+  "qa_pairs": [
+    [
+      "Kafatası ve omurga yaralanmalarında ilkyardım nasıl olmalıdır?",
+      "Tıbbi yardım istenir (112), bilinç açıksa hareket etmemesi sağlanır ve **baş-boyun-gövde ekseni bozulmadan** düz pozisyonda sabitlenerek taşınma sağlanır."
+    ],
+    [
+      "Solunum kontrolü ne kadar süreyle yapılmalıdır?",
+      "Bak-Dinle-Hisset yöntemi ile en fazla 10 saniye süreyle hızlı ve dikkatli şekilde kontrol edilmelidir."
+    ],
+    [
+      "Kafatası ve omurga yaralanmalarının nedenleri nelerdir?",
+      "Yüksek bir yerden düşme, baş ve gövde yaralanması, otomobil/motosiklet kazaları, spor ve iş kazaları, yıkıntı altında kalma nedenleridir."
+    ],
+    [
+      "Hasta/yaralı nasıl hareket ettirilmelidir?",
+      "Baş-boyun-gövde ekseni esas alınarak en az 6 destek noktasından kavranmalı ve tüm hareketleri yönlendirecek sorumlu bir kişinin komutları (genellikle baş kısmını tutan kişi) ile hareket edilmelidir."
+    ],
+    [
+      "Solunum durması nedir?",
+      "Solunum hareketlerinin durması nedeniyle vücudun yaşamak için ihtiyacı olan oksijenden yoksun kalmasıdır."
+    ],
+    [
+      "Solunum yolu ile zehirlenmelerde ilkyardım nasıl olmalıdır?",
+      "Hasta temiz havaya çıkarılır, yaşam belirtileri değerlendirilir ve yarı oturur pozisyonda tutulur; bilinç kapalı ise koma pozisyonu verilir ve tıbbi yardım istenir (112)."
+    ],
+    [
+      "Bebeklerde yabancı cisim çıkarılırken pozisyon nasıl olmalıdır?",
+      "Bebek yüzüstü kol üzerine yatırılır, başı vücudundan aşağıda ve gergin olacak şekilde tutularak yerçekiminden faydalanılır."
+    ],
+    [
+      "Kalp masajı bası noktası neresidir?",
+      "Göğüs kemiğinin (sternum) alt ve üst ucu tespit edilerek alt yarısına bir elin topuğu yerleştirilir."
+    ],
+    [
+      "Bebeklerde (0-12 ay) Temel Yaşam Desteği nasıl yapılır?",
+      "Ayak tabanına vurularak bilinç kontrol edilir ve iki parmakla göğüs kemiği 4 cm aşağı inecek şekilde 30:2 oranında masaj ve solunum uygulanır."
+    ],
+    [
+      "İlkyardım ve acil tedavi arasındaki fark nedir?",
+      "İlkyardım eğitim almış herkesin yaptığı müdahale iken, acil tedavi ehliyetli sağlık personeli tarafından gerekli donanımla yapılan müdahaledir."
+    ],
+    [
+      "Çocuklarda kalp durmasının başlıca nedenleri nelerdir?",
+      "Genellikle yabancı cisim tıkanmaları, enfeksiyonlar, kafa travması, zehirlenmeler ve suda boğulmalar nedeniyle önce solunum durur, buna bağlı olarak kalp durur."
+    ],
+    [
+      "Boğulmalarda genel ilkyardım işlemleri ne olmalıdır?",
+      "Boğulma nedeni ortadan kaldırılır, bilinç ve yaşamsal bulgular kontrol edilir, Temel Yaşam Desteği sağlanır ve derhal tıbbi yardım istenir (112)."
+    ],
+    [
+      "Yaraların ortak belirtileri nelerdir?",
+      "Ağrı, kanama ve yara kenarının ayrılması yaraların ortak belirtileridir."
+    ],
+    [
+      "Temel Yaşam Desteği nedir?",
+      "Hava yolu açıklığı sağlandıktan sonra, solunumu ve/veya kalbi durmuş kişiye yapay solunum ve dış kalp masajı ile yapılan ilaçsız müdahalelerdir."
+    ],
+    [
+      "Kulak kanamasında ilkyardım nasıl yapılır?",
+      "Kanama hafifse temizlenir, ciddi ise kulak tıkamadan kapatılır ve hasta bilincine göre (bilinçli sırt üstü, bilinçsiz kanayan kulak üzerine yan) yatırılır."
+    ],
+    [
+      "Sara krizinin belirtileri nelerdir?",
+      "Önceden oluşan kokular alma, kasılmalar, ani bilinç kaybıyla yığılma, yoğun adale kasılmaları, nefes kesilmesi, morarma, aşırı tükürük salgılanması ve dil ısırma gibi belirtiler görülür."
+    ],
+    [
+      "Turnike uygulamasında dikkat edilecek hususlar neler olmalıdır?",
+      "Malzeme genişliği 8-10 cm olmalı, kesici malzeme kullanılmamalı, uygulama saati not edilmeli ve 15-20 dakikada bir gevşetilmelidir."
+    ],
+    [
+      "Uzuv kopması durumunda kopan parça nasıl taşınır?",
+      "Kopan parça su geçirmez kapalı bir torbaya konur, bu torba da buzlu su içeren ikinci bir torbaya (buzla direkt temas etmeyecek şekilde) konularak taşınır."
+    ],
+    [
+      "Sedyenin iki kişi tarafından taşınması nasıl yapılır?",
+      "Her iki ilkyardımcı sedyenin iki ucundaki iç kısımda çömelir, komutla kaldırır ve öndeki ilkyardımcı sağ, arkadaki sol ayağı ile dönüşümlü adımlarla yürümeye başlar."
+    ],
+    [
+      "Ateş nedeniyle oluşan havalede ilkyardım nasıl olmalıdır?",
+      "Öncelikle hasta ıslak havlu veya çarşafa sarılır; ateş düşmüyorsa oda sıcaklığında bir küvete sokulur ve tıbbi yardım istenir (112)."
+    ],
+    [
+      "Cilt yolu ile zehirlenmelerde ilkyardım nasıl olmalıdır?",
+      "Ellerin zehirli madde ile teması önlenmeli, zehir bulaşmış giysiler çıkartılmalı ve deri 15–20 dakika boyunca bol suyla yıkanmalıdır."
+    ],
+    [
+      "Kan şekeri düşmesinde ilkyardım nasıl olmalıdır?",
+      "Bilinci yerinde ve kusmuyorsa ağızdan şeker veya şekerli içecekler verilir; 15-20 dakikada belirtiler geçmezse tıbbi yardım çağrılır."
+    ],
+    [
+      "Bilinci kapalı kişide ilkyardım nasıl olmalıdır?",
+      "Yaşam bulguları değerlendirilir (ABC), hasta/yaralıya koma pozisyonu verilir ve yardım çağrılır (112); yardım gelene kadar sık sık solunum ve nabız kontrol edilir."
+    ],
+    [
+      "Ciddi yaralanmalarda ilkyardım nasıl olmalıdır?",
+      "Saplanan yabancı cisimler çıkarılmaz, kanama durdurulur, yara içi kurcalanmadan temiz ve nemli bir bezle örtülerek bandaj uygulanır ve tıbbi yardım istenir."
+    ],
+    [
+      "Kulağa yabancı cisim kaçmasında ilkyardım nasıl olmalıdır?",
+      "Kesinlikle sivri ve delici bir cisimle müdahale edilmez ve su değdirilmez; derhal tıbbi yardım istenir (112)."
+    ],
+    [
+      "Zehirlenmelerde genel ilkyardım kuralları nelerdir?",
+      "Zehirlenmeye neden olan maddenin vücuttan uzaklaştırılması, hayati fonksiyonların devamının sağlanması ve hızla sağlık kuruluşuna bildirilmesi (112) genel kurallardır."
+    ],
+    [
+      "Çocuklarda suni solunum nasıl yapılır?",
+      "Ağız ve burun kapatılarak, her biri 1 saniye süren ve göğsü yükseltecek kadar hava üflenen 2 etkili kurtarıcı nefes verilir."
+    ],
+    [
+      "Kalp Spazmı (Angina Pektoris) belirtileri nelerdir?",
+      "Sıkıntı, nefes darlığı, göğüs ortasından kollara, boyuna, sırta ve çeneye ilerleyen ağrı hissidir; genellikle fiziksel zorlanma veya heyecan sonucu ortaya çıkar ve istirahat ile durur."
+    ],
+    [
+      "Karbon monoksit zehirlenmesi belirtileri nelerdir?",
+      "Aşırı yorgunluk, grip belirtileri, bulantı/kusma, baş dönmesi, cilt ve tırnaklarda kiraz kırmızısı renk değişimi, göğüs ağrısı ve koma belirtileridir."
+    ],
+    [
+      "İlkyardım nedir?",
+      "Herhangi bir kaza veya yaşamı tehlikeye düşüren bir durumda, sağlık görevlilerinin yardımı sağlanıncaya kadar mevcut araç ve gereçlerle yapılan ilaçsız uygulamalardır."
+    ],
+    [
+      "Bebeklerde Temel Yaşam Desteği oranı nedir?",
+      "30 göğüs basısı ve 2 suni solunum (30:2) şeklinde uygulanır."
+    ],
+    [
+      "Hareket sistemi hangi yapılardan oluşur?",
+      "Kemikler, eklemler ve kaslardan oluşur; vücudun hareket etmesini, desteklenmesini ve korunmasını sağlar."
+    ],
+    [
+      "Ağızdan burna suni solunum nasıl yapılır?",
+      "Hasta/yaralının ağzı kapatılır ve burnundan nefes verilir; nefesin çıkışı için el çekilerek kontrol edilir."
+    ],
+    [
+      "Boğulma nedenleri nelerdir?",
+      "Bayılma/bilinç kaybı sonucu dilin geriye kayması, nefes borusuna sıvı/yabancı cisim dolması, asılma, akciğerlerin zedelenmesi ve gazla zehirlenme boğulma nedenleridir."
+    ],
+    [
+      "Solunum yolunu tıkayan etkenler nelerdir?",
+      "Dilin geriye kaçması, yabancı cisimler, doku hasarı ve ödem/alerjik reaksiyon gibi hastalıklar solunum yolunu tıkayabilir."
+    ],
+    [
+      "Çocuklarda baş-çene pozisyonu nasıl verilir?",
+      "Bir el alna, diğer elin parmak uçları çeneye yerleştirilir; çene, uzun kenarı yere dik gelecek şekilde geriye itilir."
+    ],
+    [
+      "Sürükleme yöntemleri nelerdir?",
+      "Çok kilolu/iriyarı kişilerin veya dar/basık yerlerden çıkarılması gerekiyorsa Ayak bileklerinden sürükleme ve Koltuk altından tutarak sürükleme yöntemleri uygulanır."
+    ],
+    [
+      "Bayılma (Senkop) belirtileri nelerdir?",
+      "Baş dönmesi, baygınlık, yere düşme, bacaklarda uyuşma, yüzde solgunluk, üşüme, terleme ve hızlı/zayıf nabız bayılma belirtileridir."
+    ],
+    [
+      "Hava yolu tıkanıklığı nedir?",
+      "Hava yolunun, solunumu gerçekleştirmek için gerekli havanın geçişine tam veya kısmi olarak engel olacak şekilde tıkanmasıdır."
+    ],
+    [
+      "Koma pozisyonu (Yarı yüzükoyun-Yan pozisyon) nasıl verilir?",
+      "Hastanın döndürüleceği tarafa diz çökülür, karşı kolu omzuna konur ve karşı bacağı dik açıyla kıvrılır. Karşı taraf omuz ve kalçasından tutularak tek hamlede çevrilir ve baş uzatılan kolun üzerine yan pozisyonda hafif öne eğik konur."
+    ],
+    [
+      "Bebeklerde tam tıkanıklıkta hava yolu nasıl açılır?",
+      "Bebek bir kol üzerine ters yatırılır ve 5 kez el bileği iç kısmı ile kürek kemiklerinin arasına hafifçe vurulur; ardından 5 kez göğüs kemiğinin alt kısmına baskı uygulanır."
+    ],
+    [
+      "Isı ile oluşan yanıklarda ilkyardım işlemleri nedir?",
+      "Yanık bölge en az 20 dakika çeşme suyu altında tutulur, ödem oluşabileceği düşünülerek yüzük/saat gibi eşyalar çıkarılır ve su toplamış yerler patlatılmaz."
+    ],
+    [
+      "İlkyardımcının müdahale ile ilgili yapması gerekenler nelerdir?",
+      "Hasta/yaralı durumu değerlendirilir, korku ve endişeleri giderilir, yardımcı kişiler organize edilir, kendi olanaklarıyla gerekli müdahalelerde bulunulur, kırıklara yerinde müdahale edilir ve hasta sıcak tutulur."
+    ],
+    [
+      "Nedenlerine göre havale çeşitleri nelerdir?",
+      "Ateş nedeniyle oluşan havaleler ve Sara krizi (Epilepsi) olmak üzere çeşitleri vardır."
+    ],
+    [
+      "Solunum sistemi hangi organlardan oluşur?",
+      "Solunum yolları ve akciğerlerden oluşur; vücuda gaz alışverişi görevini yaparak dokuların oksijenlenmesini sağlar."
+    ],
+    [
+      "İlkyardımın ABC’si nedir?",
+      "Bilinç kontrol edildikten sonra sırasıyla Hava yolu açıklığı (A), Solunum (B) ve Dolaşımın (C) değerlendirilmesidir."
+    ],
+    [
+      "Çocuklarda Temel Yaşam Desteğine nasıl başlanır?",
+      "Yalnız ilkyardımcı 30:2 göğüs basısı ve suni solunumu 5 tur uyguladıktan sonra 112'yi kendisi arar; çevrede biri varsa hemen aratır."
+    ],
+    [
+      "Deniz canlıları sokmasında ilkyardım nasıl olmalıdır?",
+      "Yaralı bölge hareket ettirilmez, batan diken varsa çıkartılır, etkilenen bölge ovulmamalı ve **sıcak uygulama** yapılmalıdır."
+    ],
+    [
+      "Sindirim yoluyla zehirlenmede ilkyardım nasıl olmalıdır?",
+      "Bilinç kontrol edilir, ağız ve temas eden eller yıkanır, kusma ve ishal gibi belirtiler değerlendirilir. **Yakıcı madde alındıysa hasta asla kusturulmaz** ve bilinç kaybı varsa koma pozisyonu verilir."
+    ],
+    [
+      "Kirli (enfekte) yaralar hangileridir?",
+      "Gecikmiş (6 saatten fazla), dikişleri ayrılmış, kenarları muntazam olmayan, çok kirli/derin, ateşli silah, ısırma ve sokma ile oluşan yaralardır."
+    ],
+    [
+      "Yanık nedir?",
+      "Herhangi bir ısıya maruz kalma sonucu oluşan doku bozulmasıdır; sıcak su, elektrik akımı veya kimyasal maddeler nedeniyle de oluşabilir."
+    ],
+    [
+      "Havale nedir?",
+      "Sinir sistemindeki bir tahriş yüzünden beyinde meydana gelen elektriksel boşalmalar sonucu oluşan ve vücudun adale yapısında kontrol edilemeyen kasılmalarla seyreden durumdur."
+    ],
+    [
+      "Karbon monoksit zehirlenmesi nedir?",
+      "Karbon monoksit (CO) renksiz ve kokusuz bir gaz olup, hemoglobine bağlanma kapasitesi oksijenden 280 kat fazladır ve bu nedenle doku oksijenlenmesini bozar."
+    ],
+    [
+      "Kan şekeri aniden düştüğünde hangi belirtiler görülür?",
+      "Korku, terleme, hızlı nabız, titreme, aniden acıkma, yorgunluk ve bulantı görülür."
+    ],
+    [
+      "Şok nedir?",
+      "Kalp-damar sisteminin yaşamsal organlara yeterli kanlanma yapamaması sonucu ortaya çıkan ve tansiyon düşüklüğü ile seyreden akut dolaşım yetmezliğidir."
+    ],
+    [
+      "Yılan sokmalarında ilkyardım nasıl olmalıdır?",
+      "Hasta sakinleştirilir, yara su ile yıkanır, baskı yapabilecek eşyalar çıkarılır, yara üstünden dolaşımı engellemeyecek şekilde bandaj uygulanır (**Turnike uygulanmaz**) ve soğuk uygulama yapılır."
+    ],
+    [
+      "Yanık çeşitleri nelerdir?",
+      "Fiziksel (ısı, elektrik, ışın, sürtünme, donma) ve kimyasal (asit/alkali) yanıklar olmak üzere çeşitleri vardır."
+    ],
+    [
+      "Kan şekeri düşüklüğü yavaş ve uzun sürede oluşursa hangi belirtiler görülür?",
+      "Baş ağrısı, görme bozukluğu, uyuşukluk, zayıflık, konuşma güçlüğü, kafa karışıklığı, sarsıntı ve şuur kaybı görülür."
+    ],
+    [
+      "Havale nedenleri nelerdir?",
+      "Kafa travmasına bağlı beyin yaralanmaları, beyin enfeksiyonları, yüksek ateş ve bazı hastalıklardır."
+    ],
+    [
+      "Temel yaşam desteği sırasında karşılaşılan sorunlar nelerdir?",
+      "Mide şişkinliği, göğüs kemiği (sternum) ve kaburga kırıkları ile yağ embolisi görülebilir."
+    ],
+    [
+      "Göze toz gibi küçük madde kaçmasında ilkyardım nasıl olmalıdır?",
+      "Göz ışığa doğru çevrilir, alt ve üst göz kapağı kontrol edilir ve nemli temiz bir bezle çıkarılmaya çalışılır; hasta gözünü kırpıştırmalı ve göz ovulmamalıdır."
+    ],
+    [
+      "Hava yolunu açmak için Baş-Çene pozisyonu nasıl verilir?",
+      "Bir el alına, diğer elin iki parmağı çene kemiğine yerleştirilir; alından bastırılıp çeneden kaldırılarak baş geriye doğru itilir."
+    ],
+    [
+      "Sinir sistemi neyi sağlar?",
+      "Bilinç, anlama, düşünme, algılama, hareketlerin uyumu, denge, solunum ve dolaşımı sağlar."
+    ],
+    [
+      "Deniz canlıları sokmasında belirtiler nelerdir?",
+      "Kızarma, şişme, iltihaplanma, sıkıntı hissi, huzursuzluk, havale ve baş ağrısı gibi lokal ve genel belirtiler görülür."
+    ],
+    [
+      "Göğüs ağrısında ilkyardım nasıl olmalıdır?",
+      "Hastanın yaşamsal bulguları kontrol edilir, hemen dinlenmeye alınarak yarı oturur pozisyon verilir, kullandığı ilaçları almasına yardım edilir ve yardım istenerek (112) sağlık kuruluşuna sevki sağlanır."
+    ],
+    [
+      "Çocuklarda solunum sistemi yetişkinlerden nasıl farklıdır?",
+      "Çocuklarda dil daha büyük, gırtlak daha geniş/öne doğru/huni şeklinde, burun delikleri daha dar ve solunum yolundaki kıkırdaklar daha gevşektir."
+    ],
+    [
+      "Yara nedir?",
+      "Bir travma sonucu deri ya da mukozanın bütünlüğünün bozulmasıdır ve enfeksiyon riski artar."
+    ],
+    [
+      "Yanığın vücuttaki olumsuz etkileri nelerdir?",
+      "Ağrı ve sıvı kaybına bağlı olarak şok meydana gelir ve vücuttaki mikrop ve toksinlerle enfeksiyon oluşur."
+    ],
+    [
+      "Sıcak çarpmasından korunmak için alınması gereken önlemler nelerdir?",
+      "Şapka, güneş gözlüğü gibi aksesuarlar kullanılmalı, açık renkli giysiler giyilmeli, bol sıvı tüketilmeli ve direkt güneş ışığında kalınmamalıdır."
+    ],
+    [
+      "Bilinç kaybı nedenleri nelerdir?",
+      "Bayılma (Senkop) korku, sıcak, yorgunluk, kan şekeri düşmesi gibi nedenlerle oluşurken; Koma ise kafa travmaları, zehirlenmeler, aşırı alkol/uyuşturucu kullanımı veya şeker hastalığı gibi nedenlerle oluşabilir."
+    ],
+    [
+      "Delici karın yaralanmalarında ne gibi sorunlar olabilir?",
+      "Karın bölgesindeki organlar zarar görebilir, iç ve dış kanama ile buna bağlı şok oluşabilir ve bağırsaklar dışarı çıkabilir."
+    ],
+    [
+      "Elektrikli araçlarda veya gaz kaçağı şüphesinde olay yerinde ne yapılmalıdır?",
+      "Olası patlama ve yangın riskini önlemek için sigara içilmemeli, gaz varsa havalandırılmalı, kıvılcım oluşturacak çağrı araçları kullanılmamalıdır."
+    ],
+    [
+      "Bebeklerde kalp durması genellikle nasıl gelişir?",
+      "Yetişkinlerin aksine, bebeklerde genellikle önce solunum problemleri, ardından dolaşım problemleri ve kalp durması görülür."
+    ],
+    [
+      "Sara krizi (Epilepsi) nedir?",
+      "Doğum sırasında veya sonrasında herhangi bir nedenle beyin zedelenmesi oluşan kişilerde gelişen kronik bir hastalıktır."
+    ],
+    [
+      "Hangi durumlarda boğucu sargı (turnike) uygulanmalıdır?",
+      "Çok sayıda yaralı varsa (tek ilkyardımcı), uzuv kopması durumunda veya baskı noktalarına rağmen kanama durdurulamıyorsa uygulanmalıdır."
+    ],
+    [
+      "Suni solunum sırasında mide şişkinliği neden olur?",
+      "Soluk yolu tam açık olmadığında veya çok kuvvetli/fazla nefes verildiğinde hava mideye dolarak şişkinliğe neden olur."
+    ],
+    [
+      "İlkyardımın öncelikli amaçları nelerdir?",
+      "Hayati tehlikeyi kaldırmak, yaşamsal fonksiyonları sürdürmek, durumun kötüleşmesini önlemek ve iyileşmeyi kolaylaştırmaktır."
+    ],
+    [
+      "Bilinç düzeyleri kaç derecedir?",
+      "Kişinin bilinci yerinde ise tüm uyarılara cevap verir; bilinç kaybı 1. derece (sözlü cevap), 2. derece (ağrılı cevap) veya 3. derece (tepkisizlik) olabilir."
+    ],
+    [
+      "Bebeklerde bilinç kontrolü nasıl yapılır?",
+      "Bebeğin ayak tabanına hafifçe vurularak bilinç kontrol edilir."
+    ],
+    [
+      "Tam tıkanıklık olan kişilerde Heimlich manevrası nasıl uygulanır?",
+      "Hastanın arkasına geçilir, yumruk göğüs kemiği altına konularak arkaya ve yukarı doğru kuvvetle 5 kez bastırılır; bu işlem 5 kez sırta vurma ile dönüşümlü tekrarlanır."
+    ],
+    [
+      "Hayvan ısırmalarında ilkyardım nasıl olmalıdır?",
+      "Hafif yaralanmalarda yara 5 dakika süreyle sabun ve soğuk suyla yıkanır, ciddi kanama varsa temiz bezle basınç uygulanır ve derhal tıbbi yardım istenerek (112) hasta aşı için uyarılır."
+    ],
+    [
+      "Solunum yolu tıkanıklığında ağız içine kör dalış yapılır mı?",
+      "Hayır, cisim görülmüyorsa asla parmak ile kör dalış yapılmaz; aksi takdirde cisim daha ileri itilebilir."
+    ],
+    [
+      "Arı sokmalarının belirtileri nelerdir?",
+      "Acı, şişme ve kızarıklık gibi lokal belirtiler olur; alerjik bünye veya ağız içi sokmaları tehlikeli olabilir."
+    ],
+    [
+      "Acil taşıma teknikleri nelerdir?",
+      "Olağanüstü tehlike söz konusuysa, yaralının yeri değiştirilmemeli kuralı bozulur ve en kısa sürede güvenli bir yere taşınması zorunludur."
+    ],
+    [
+      "Göğüste kuvvetli ağrı nedenleri nelerdir?",
+      "En sık nedenler kalp spazmı (Angina Pektoris) ve kalp krizi (Miyokart Enfarktüsü)'dür, her ikisi de kalp kasının belli bir yerine gönderilen kanın azalması sonucu oluşur."
+    ],
+    [
+      "Zehirlenmelerde genel belirtiler nelerdir?",
+      "Sindirim sistemi bozuklukları (bulantı, kusma), sinir sistemi bozuklukları (bilinç kaybı, havale) ve solunum/dolaşım sistemi bozuklukları (nefes darlığı, nabız bozukluğu) zehirlenmelerin genel belirtileridir."
+    ],
+    [
+      "Toplardamar (ven) kanaması nasıldır?",
+      "Koyu renkli ve sızıntı şeklindedir."
+    ],
+    [
+      "Akrep sokmalarında ilkyardım nasıl olmalıdır?",
+      "Sokulan bölge hareket ettirilmez, yatar pozisyonda tutulur, soğuk uygulama ve kan dolaşımını engellemeyecek şekilde bandaj uygulanır; yara üzerine hiçbir girişim yapılmaz."
+    ],
+    [
+      "Şofben kazalarında ilkyardım nasıl olmalıdır?",
+      "Kişi ortamdan uzaklaştırılır, hareket ettirilmez, yaşam bulguları değerlendirilir (ABC), havayolu açıklığı sağlanır ve tıbbi yardım istenir (112)."
+    ],
+    [
+      "Suda boğulma durumunda ilkyardım nasıl olmalıdır?",
+      "Özellikle soğuk havalarda 20-30 dakika geçse bile yapay solunum ve kalp masajına başlanmalıdır; suni solunuma mümkünse su içerisinde iken başlanır ve hasta hızla sığ suya çekilmelidir."
+    ],
+    [
+      "Bilinç bozukluğu/bilinç kaybı nedir?",
+      "Beynin normal faaliyetlerindeki aksama nedeniyle, uyku halinden başlayarak hiçbir uyarıya cevap vermeme haline kadar giden, bilincin kısmen ya da tamamen kaybolması halidir. Bayılma (Senkop) kısa süreli ve geçici iken, Koma ise uzun süreli bilinç kaybıdır."
+    ],
+    [
+      "Ciddi yaralanmalar nelerdir?",
+      "Kenarları birleşmeyen (2-3 cm), kanaması durdurulamayan, kas/kemiğin göründüğü, delici, yabancı cisim saplanmış olan, insan veya hayvan ısırıkları ciddi yaralanmalardır."
+    ],
+    [
+      "Vücutta nabız alınabilen bölgeler nelerdir?",
+      "Şah damarı, ön-kol damarı, bacak damarı ve kol damarından nabız alınabilir."
+    ],
+    [
+      "Karbon monoksit zehirlenmesinde ilkyardım nasıl olmalıdır?",
+      "Kişi ortamdan uzaklaştırılır, hareket ettirilmez, yaşam bulguları değerlendirilir (ABC) ve hava yolu açıklığı sağlanarak tıbbi yardım istenir (112)."
+    ],
+    [
+      "Kafatası ve omurga yaralanmalarında belirtiler nelerdir?",
+      "Bilinç düzeyinde/hafızada değişiklikler, baş/boyun/sırtta ağrı, karıncalanma, hareket kaybı, kulak/burundan beyin omurilik sıvısı gelmesi ve morluklar belirtileridir."
+    ],
+    [
+      "112’nin aranması sırasında nelere dikkat edilmelidir?",
+      "Sakin olunmalı, net cevap verilmeli, kesin yer bilgisi, arayanın kimliği, hasta/yaralı sayısı ve durumu bildirilmelidir."
+    ],
+    [
+      "Yanıklar nasıl derecelendirilir?",
+      "1. derece (kızarıklık/ağrı), 2. derece (su dolu kabarcıklar/bül) ve 3. derece (tüm tabakaların etkilenmesi, ağrısız siyah bölge) olarak derecelendirilir."
+    ],
+    [
+      "İlkyardımcının ölüm kararını verme yetkisi var mıdır?",
+      "Hayır, ilkyardımcının ölüm kararı verme yetkisi yoktur; sonlandırma kriterleri gerçekleşene kadar uygulamaya devam etmelidir."
+    ],
+    [
+      "Sıcak çarpmasında risk grupları var mıdır?",
+      "Kalp/tansiyon/diyabet/kanser/böbrek hastaları, yaşlılar (65 yaş üstü), küçük çocuklar (5 yaş altı) ve hamileler risk altındadır."
+    ],
+    [
+      "Yetişkinlerde yapay solunum nasıl yapılır?",
+      "Hava yolu açıldıktan sonra solunum Bak-Dinle-Hisset yöntemi ile değerlendirilir ve normal solunum yoksa hemen başlanır."
+    ],
+    [
+      "Kimyasal yanıklarda ilkyardım nasıl olmalıdır?",
+      "Deriyle temas eden kimyasal maddenin teması kesilmeli, bölge bol ve tazyiksiz suyla en az 15-20 dakika yıkanmalıdır."
+    ],
+    [
+      "Sedye ile taşıma tekniklerinde genel kurallar nelerdir?",
+      "Hasta/yaralı düşmeyi önlemek için sedyeye bağlanmalı, başı gidiş yönünde olmalı, sedye daima yatay konumda tutulmalı ve güçlü olan ilkyardımcı hasta/yaralının baş kısmında olmalıdır."
+    ],
+    [
+      "Kanama nedir?",
+      "Damar bütünlüğünün bozulması sonucu kanın vücut içine veya dışına doğru akmasıdır."
+    ],
+    [
+      "Atardamar (arter) kanaması nasıldır?",
+      "Kalp atımları ile uyumlu olarak kesik kesik akar ve açık renklidir."
+    ],
+    [
+      "Yılan sokmalarının belirtileri nelerdir?",
+      "Bölgesel morluk ve iltihaplanma, kusma/karın ağrısı/ishal gibi sindirim bozuklukları, aşırı susuzluk, şok, kanama ve kalpte ritim bozukluğu gibi belirtiler verir."
+    ],
+    [
+      "Kaç çeşit kanama vardır?",
+      "Vücutta aktığı bölgeye göre dış, iç ve doğal deliklerden kanama; damar tipine göre atardamar, toplardamar ve kılcal damar kanaması olmak üzere çeşitleri vardır."
+    ],
+    [
+      "Sara krizinde ilkyardım nasıl olmalıdır?",
+      "Krizin kendi sürecini tamamlaması beklenir, hasta bağlanmaya veya kilitlenmiş çenesi açılmaya çalışılmaz; başının altına yumuşak bir malzeme konarak yaralanması önlenir."
+    ],
+    [
+      "Yanığın ciddiyetini belirleyen faktörler nelerdir?",
+      "Derinlik, yaygınlık, bölge, enfeksiyon riski, yaş, solunum yoluyla görülen zarar ve önceden var olan hastalıklar ciddiyeti belirler."
+    ],
+    [
+      "Zehirlenme nedir?",
+      "Vücuda zehirli (toksik) bir maddenin girmesi sonucu normal fonksiyonların bozulmasıdır."
+    ],
+    [
+      "Temel yaşam desteği ne zaman sonlandırılmalıdır?",
+      "Hastanın yaşamsal refleksleri (solunum vb.) geri geldiğinde, ilkyardımcı tükenince veya 112 ekibi geldiğinde sonlandırılır."
+    ],
+    [
+      "Temel yaşam desteğinde etik kural nedir?",
+      "İlkyardımcı, kendi hayatını riske atmadan, cins ve ırk ayrımı yapmaksızın müdahale etmek zorundadır."
+    ],
+    [
+      "Olay yerini değerlendirmenin amacı nedir?",
+      "Olay yerinde tekrar kaza olma riskini ortadan kaldırmak ve hasta/yaralı sayısının ve türlerinin belirlenmesidir."
+    ],
+    [
+      "Bebeklerde kalp basısı derinliği ne kadar olmalıdır?",
+      "Göğüs kemiği 4 cm (yandan bakıldığında göğüs yüksekliğinin 1/3'ü kadar) aşağı inecek şekilde uygulanır."
+    ],
+    [
+      "Boğulma nedir?",
+      "Vücuttaki dokulara yeterli oksijen gitmemesi sonucu dokularda bozulma meydana gelmesidir."
+    ],
+    [
+      "Kafatası ve omurga yaralanmaları neden önemlidir?",
+      "Merkezi sinir sistemi etkilenebilir, omurgada sıkışma veya ayrılma meydana gelebilir ve trafik kazalarındaki ölümlerin %80'i bu yaralanmalardan kaynaklanır."
+    ],
+    [
+      "Şok pozisyonu nasıl verilir?",
+      "Hasta sırt üstü yatırılır, bacakları 30 cm kadar yukarı kaldırılarak altına destek konur ve üzeri örtülerek sıcak tutulur."
+    ],
+    [
+      "Hasta/yaralı taşınmasında genel kurallar nelerdir?",
+      "İlkyardımcı kendi sağlığını riske sokmamalı; sırtın gerginliğini korumak için dizler ve kalçalar bükülmeli, yavaş ve düzgün adımlarla yürünmeli ve yükü kaldırırken kalça kasları kullanılmalıdır."
+    ],
+    [
+      "Dolaşım sistemi hangi yapılardan oluşur?",
+      "Kalp, kan damarları ve kandan oluşur; vücut dokularına oksijen, besin ve hormon taşır."
+    ],
+    [
+      "Vücutta baskı uygulanacak noktalar nelerdir?",
+      "Atardamar kanamalarında kanayan yere en yakın Boyun, Köprücük kemiği üzeri, Koltukaltı, Kolun üst bölümü, Kasık ve Uyluk bölgelerine baskı uygulanır."
+    ],
+    [
+      "Donukta ilkyardım nasıl olmalıdır?",
+      "Hasta ılık ortama alınır, kuru giysiler giydirilir, sıcak içecek verilir, su toplamış bölgeler patlatılmaz ve donuk bölge **ovulmadan** kendi kendine ısınması sağlanır."
+    ],
+    [
+      "Kafatası yaralanmaları çeşitleri nelerdir?",
+      "Saçlı deride yaralanmalar, kafatası kırıkları, beyin zedelenmeleri, yüz yaralanmaları ve omurga (bel kemiği) yaralanmalarıdır."
+    ],
+    [
+      "Boşaltım sistemi hangi organlardan oluşur?",
+      "İdrar borusu, idrar kesesi, idrar kanalları ve böbreklerden oluşur; kanı süzerek vücuttaki iç dengeyi korur."
+    ],
+    [
+      "Koma belirtileri nelerdir?",
+      "Yutkunma ve öksürük gibi tepkilerin, sesli ve ağrılı dürtülere karşı tepkinin kaybolması, ayrıca idrar ve gaita kaçırma koma belirtileridir."
+    ],
+    [
+      "Kalp durması nedir?",
+      "Bilinci kapalı kişide kalp atımının olmaması durumudur ve en kısa sürede müdahale edilmezse beyin hasarı oluşur."
+    ],
+    [
+      "Göze batan veya metal cisim kaçmışsa ilkyardım nasıl olmalıdır?",
+      "Hasta yerinden oynatılmaz, göze hiçbir şekilde dokunulmaz ve derhal tıbbi yardım istenir (112) ya da göz uzmanı olan bir sağlık kuruluşuna gitmesi sağlanır."
+    ],
+    [
+      "Zehirlenme hangi yollarla meydana gelir?",
+      "Zehirlenme, en sık rastlanan Sindirim yoluyla (kimyasal, bozuk gıda, ilaç), Solunum yoluyla (gazlar, duman) ve Cilt yoluyla (böcek sokması, zirai ilaçlar) olmak üzere üç grupta meydana gelir."
+    ],
+    [
+      "İlkyardımcının özellikleri nasıl olmalıdır?",
+      "İlkyardımcı insan vücudu ile ilgili temel bilgiye sahip, sakin, kendine güvenli, pratik olmalı ve eldeki olanakları değerlendirebilmelidir."
+    ],
+    [
+      "Yaralanmalarda ilkyardım nasıl olmalıdır?",
+      "Yaşam bulguları değerlendirilir, kanama durdurulur, üzeri kapatılır ve yabancı cisimlere dokunulmadan sağlık kuruluşuna sevki sağlanır."
+    ],
+    [
+      "Sıcak çarpmasında ilkyardım nasıl olmalıdır?",
+      "Hasta serin ve havadar bir yere alınır, giysiler çıkarılır, sırt üstü yatırılarak kol ve bacaklar yükseltilir ve bilinci açıksa tuzlu/karbonatlı sıvı içirilir."
+    ],
+    [
+      "Donuk belirtileri nelerdir?",
+      "1. derecede solukluk/uyuşukluk; 2. derecede gerginlik/ağrı/su dolu kabarcıklar (bül); 3. derecede ise dokuların geri dönülmez biçimde hasara uğraması ve siyah bölge oluşması görülür."
+    ],
+    [
+      "Hasta/yaralının ikinci değerlendirmesi nasıl olmalıdır?",
+      "Görüşerek bilgi edinme ve baştan aşağı detaylı fiziksel kontrol (Baş, boyun, göğüs, karın, kol ve bacaklar) yapılmalıdır."
+    ],
+    [
+      "Bilinç bozukluğu durumunda ilkyardım nasıl olmalıdır?",
+      "Kişi bayılacaksa sırt üstü yatırılır ve ayakları 30 cm kaldırılır. Eğer bayıldıysa aynı pozisyon verilir, solunum yolu açıklığı kontrol edilir ve kusma varsa yan pozisyonda tutulur."
+    ],
+    [
+      "İlkyardımcı suni solunum yapamıyorsa ne yapmalıdır?",
+      "Eğer ilkyardımcı suni solunum yapamayacak durumda ise temel yaşam desteğine sadece kesintisiz kalp masajı ile devam edebilir."
+    ],
+    [
+      "Bebeklerde yalnız olan ilkyardımcı 112'yi ne zaman arar?",
+      "30 göğüs basısı ve 2 suni solunum döngüsünü **5 tur** uyguladıktan sonra 112'yi kendisi arar."
+    ],
+    [
+      "Elektrik yanıklarında ilkyardım nasıl olmalıdır?",
+      "Hasta/yaralıya dokunmadan önce elektrik akımı kesilmeli, su ile müdahale edilmemeli ve hareket ettirilmemelidir."
+    ],
+    [
+      "Çocuklarda Temel Yaşam Desteği döngüsü nasıldır?",
+      "30 göğüs basısı ve 2 suni solunum (30:2) şeklinde uygulanır."
+    ],
+    [
+      "Kısmi hava yolu tıkanıklığı belirtileri nelerdir?",
+      "Hasta öksürür, nefes alabilir ve konuşabilir."
+    ],
+    [
+      "Kusma durumunda hasta ne yapılmalıdır?",
+      "Hasta veya yaralıda kusma oluşmuşsa hemen yan yatırılır, böylece kusmuğun soluk yolunu tıkaması önlenir."
+    ],
+    [
+      "Sıcak çarpması belirtileri nelerdir?",
+      "Adale krampları, baş dönmesi, güçsüzlük, solgun ve sıcak deri, bol terleme (sonra azalır), mide krampları, hızlı nabız ve bilinç kaybı belirtileridir."
+    ],
+    [
+      "Bebeklerde hava yolu açıklığı nasıl sağlanır?",
+      "Baş-çene pozisyonu verilirken baş *hafifçe* geriye itilir (çok geriye değil); omuz altına havlu konularak da hava yolu açılabilir."
+    ],
+    [
+      "Tam hava yolu tıkanıklığı belirtileri nelerdir?",
+      "Hasta nefes alamaz, acı çeker, ellerini boynuna götürür, konuşamaz ve rengi morarmıştır."
+    ],
+    [
+      "Acil tedavi nedir?",
+      "Acil tedavi ünitelerinde, doktor ve sağlık personeli tarafından yapılan tıbbi müdahalelerdir."
+    ],
+    [
+      "Delici göğüs yaralanmalarında ilkyardım nasıl olmalıdır?",
+      "Yara üzerine plastik poşet sarılmış bezle kapatılır (tek ucu açık bırakılır), bilinci açık ise yarı oturur pozisyonda oturtulur ve şok önlemleri alınır."
+    ],
+    [
+      "Kısa mesafede süratli taşıma teknikleri nelerdir?",
+      "Kucakta taşıma, ilkyardımcının omzundan destek alma, sırtta taşıma (bilinçli hastalar), omuzda taşıma (itfaiyeci yöntemi) ve iki ilkyardımcı ile Altın Beşik yöntemi gibi teknikler kullanılır."
+    ],
+    [
+      "Kalp Krizi (Miyokart Enfarktüsü) belirtileri nelerdir?",
+      "Ciddi bir ölüm korkusu, yoğun sıkıntı, terleme, mide bulantısı ve kusma görülür; ağrı, kalp spazmı ağrısına benzemekle birlikte daha şiddetli ve uzun sürelidir."
+    ],
+    [
+      "Şok belirtileri nelerdir?",
+      "Kan basıncı düşer, nabız hızlı ve zayıflar, solunum hızlı ve yüzeysel olur, cilt soğuk ve soluktur, endişe ve susuzluk hissi görülür."
+    ],
+    [
+      "Kan şekeri düşüklüğü nedir?",
+      "Herhangi bir nedenle vücutta glikoz (şeker) eksildiği zaman ortaya çıkan belirtilerdir."
+    ],
+    [
+      "Bebeklerde kalp masajı nereye ve nasıl yapılır?",
+      "İki meme ucu arasındaki hayali çizginin hemen altına, orta ve yüzük parmakları dik tutularak yapılır."
+    ],
+    [
+      "Ağızdan ağza suni solunumda burun neden kapatılır?",
+      "Verilen havanın dışarı kaçmasını önleyip akciğerlere gitmesini sağlamak için burun kanatları kapatılmalıdır."
+    ],
+    [
+      "Dış kanamalarda ilkyardım uygulamaları nelerdir?",
+      "Kanayan yer üzerine temiz bir bezle bastırılır, en yakın basınç noktasına baskı uygulanır, kanayan bölge yukarı kaldırılır ve şok pozisyonu verilir."
+    ],
+    [
+      "Boğulmalarda genel belirtiler nelerdir?",
+      "Nefes almada güçlük, gürültülü ve hızlı solunum, ağızda balgam/köpük, yüz/dudak/tırnaklarda morarma, genel sıkıntı hali ve bayılma görülür."
+    ],
+    [
+      "Yalnız başınayken tam tıkanma olursa (Kendi kendine Heimlich) ne yapılmalıdır?",
+      "Bir sandalye vb. malzemenin arkasına geçip destek alarak kendi kendine karın basısı uygulanır."
+    ],
+    [
+      "Merdiven veya yokuş inip çıkarken sedye nasıl taşınmalıdır?",
+      "Sedye mümkün olabilecek en yatay pozisyonda tutulmalıdır; bunun için ayak tarafındakiler sedyeyi omuz hizasında, baş tarafındakiler uyluk hizasında tutmalıdır."
+    ],
+    [
+      "Arı sokmalarında ilkyardım nasıl olmalıdır?",
+      "Yaralı bölge yıkanır, deriden görülen arı iğnesi çıkarılır ve soğuk uygulama yapılır; ağızdan sokmalarda veya alerji durumunda buz emdirilerek tıbbi yardım istenir (112)."
+    ],
+    [
+      "Burun kanamasında ilkyardım nasıl yapılır?",
+      "Hasta oturtulur, sakinleştirilir, baş hafifçe öne eğilir ve burun kanatları 5 dakika süreyle sıkılır."
+    ],
+    [
+      "Kaç çeşit şok vardır?",
+      "Nedenlerine göre Kardiyojenik, Hipovolemik, Toksik ve Anaflaktik olmak üzere dört çeşit şok vardır."
+    ],
+    [
+      "Hasta/yaralıların ilk değerlendirilme aşamaları nelerdir?",
+      "Bilinç durumu kontrolü, Havayolu açıklığının (A), Solunumun (B) ve Dolaşımın (C) değerlendirilmesi aşamalarıdır."
+    ],
+    [
+      "Bildirme (KBK) nasıl yapılır?",
+      "Olay/kaza mümkün olduğunca hızlı bir şekilde telefon veya diğer kişiler aracılığı ile 112 Acil Yardım Merkezi'ne bildirilmelidir."
+    ],
+    [
+      "Kurtarma (Müdahale) nasıl yapılmalıdır?",
+      "Olay yerinde hasta/yaralılara müdahale hızlı ancak sakin bir şekilde yapılmalıdır."
+    ],
+    [
+      "Kan şekeri düşmesinin nedenleri nelerdir?",
+      "Şeker hastalığı tedavisine bağlı, uzun egzersizler sonrası, uzun süre aç kalma veya bağırsak ameliyatı geçirenlerde yemek sonrası nedenleri olabilir."
+    ],
+    [
+      "Sedye üzerine yerleştirme teknikleri nelerdir?",
+      "Hasta/yaralının durumuna ve ulaşılabilirlik durumuna göre Kaşık tekniği (tek taraftan ulaşım), Köprü tekniği (iki taraftan ulaşım) ve Karşılıklı durarak kaldırma (omurilik şüphesi) teknikleri uygulanır."
+    ],
+    [
+      "Hasta/yaralının değerlendirilmesinin amacı nedir?",
+      "Yaralanmanın ciddiyetini, ilkyardım önceliklerini ve yapılacak ilkyardım yöntemini belirleyerek güvenli müdahale sağlamaktır."
+    ],
+    [
+      "Buruna yabancı cisim kaçmasında ilkyardım nasıl olmalıdır?",
+      "Burun duvarına bastırarak kuvvetli bir nefes verme ile cismin atılması sağlanır; çıkmazsa tıbbi yardım istenir (112)."
+    ],
+    [
+      "Çocuklarda kalp masajı nasıl uygulanır?",
+      "Göğüs kemiğinin alt yarısına tek elin topuğuyla (yetişkin gibiyse çift el), göğüs kemiği 5 cm (yandan bakıldığında 1/3'ü kadar) çökecek şekilde dakikada 100 bası hızıyla uygulanır."
+    ],
+    [
+      "Olay yerinin değerlendirilmesinde yapılacak işler nelerdir?",
+      "Kazaya uğrayan aracı güvenli alana alma, kontağı kapatma, olay yerini işaretleme ve meraklı kişileri uzaklaştırma gibi güvenlik önlemleri alınmalıdır."
+    ],
+    [
+      "Yetişkinlerde dış kalp masajı ve yapay solunumun oranı nedir?",
+      "30 göğüs basısı ve 2 solunum (30:2) oranında, dakikada 100 bası hızında, göğüs kemiği 5 cm aşağı inecek şekilde uygulanır."
+    ],
+    [
+      "Şokta ilkyardım uygulamaları nelerdir?",
+      "Güvenlik sağlanır, kanama durdurulur, hava yolu açıklığı sağlanır, şok pozisyonu verilir, hasta sıcak tutulur ve hızla sağlık kuruluşuna sevk edilir."
+    ],
+    [
+      "Kanamalarda üçgen bandaj ne amaçla kullanılır?",
+      "Üçgen bandaj, vücudun değişik bölümlerinde yaraları sarmak ve/veya askı görevi görmek için kullanılır."
+    ],
+    [
+      "Delici göğüs yaralanmalarında ne gibi sorunlar görülebilir?",
+      "Yoğun ağrı, solunum zorluğu, morarma, kan tükürme ve açık pnömotoraks (yaradan hava girmesi) görülebilir."
+    ],
+    [
+      "Koruma (KBK) neyi kapsar?",
+      "Kaza sonuçlarının ağırlaşmasını önlemek için tehlikeleri belirleyerek olay yerinde güvenli bir çevre oluşturmayı kapsar."
+    ],
+    [
+      "Yaşam bulguları nelerdir?",
+      "Hasta/yaralının bilinci, solunumu, dolaşımı, vücut ısısı ve kan basıncı yaşam bulgularıdır."
+    ],
+    [
+      "Yetişkinlerde Temel Yaşam Desteği işlem basamakları nasıldır?",
+      "Güvenlik sağlanır, bilinç kontrol edilir, 112 aranır, sert zemine yatırılır, hava yolu açılır, solunum kontrol edilir (Bak-Dinle-Hisset) ve yoksa 30:2 kalp masajı/suni solunuma başlanır."
+    ]
+  ],
+  "neg_pairs": [
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Sertifika ücreti ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Siparişi iptal edebilir miyim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kargo ne kadar sürer?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bu kitabın yazarı kim?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Bayılmada şekerli su içirelim mi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "İade süresi kaç gün?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Şokta hangi serum takılır?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Garanti süresi kaç yıl?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Ürünlerin fiyatı ne kadar?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "En iyi hastane hangisi?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yeni bir ürün ne zaman piyasaya çıkacak?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Yanıkta hangi krem sürülür?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kalp krizinde hangi doz ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Hangi kredi kartları geçerli?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ],
+    [
+      "Kanamada hangi ilaç verilir?",
+      "Bu bilgi, elimdeki kaynak dokümanlarda yer almıyor; bu nedenle doğrulanabilir bir yanıt veremiyorum."
+    ]
+  ]
+}
