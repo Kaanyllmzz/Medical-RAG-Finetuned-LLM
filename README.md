@@ -155,4 +155,5 @@ Bu çalışmadan yola çıkarak, orijinal model ve RAG altyapısından ayrı bir
 
 **Author:** Kaan Yılmaz  
 **GitHub:** [Kaanyllmzz](https://github.com/Kaanyllmzz)  
+**LinkedIn:** [kaanylmz46](https://www.linkedin.com/in/kaanylmz46)
 **Project:** Medical-RAG-Finetuned-LLM
